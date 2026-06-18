@@ -63,7 +63,7 @@ logos, no other unrelated objects in frame, single focused composition, 16:9 asp
 
 ```
 A single standalone illustration (not a collage, not multiple panels) for an aviation
-rescue & firefighting (ARFF) training platform. One scene only, depicting: a fire monitor
+rescue & firefighting (ARFF) training platform. One scene only, depicting: a fire vehicle oshkosh fire truck monitor
 turret discharging a stream of white foam onto the ground in cascading bubbles — dark
 navy/charcoal background (#1A1A2E), flat-design vector illustration with subtle gradients,
 accent colors burnt orange (#E8593C) and steel blue (#3F84D6), no text, no logos, no other
@@ -90,8 +90,8 @@ A single standalone illustration (not a collage, not multiple panels) for an avi
 rescue & firefighting (ARFF) training platform. One scene only, depicting: a side-profile
 aircraft rescue and firefighting crash tender truck with a roof turret and warning lights
 — dark navy/charcoal background (#1A1A2E), flat-design vector illustration with subtle
-gradients, accent colors burnt orange (#E8593C) and steel blue (#3F84D6), no text, no
-logos, no other unrelated objects in frame, single focused composition, 16:9 aspect ratio.
+gradients, accent colors burnt orange (#E8593C) and steel blue (#3F84D6), no text, provided
+logos and logo of CAAN, no other unrelated objects in frame, single focused composition, 16:9 aspect ratio.
 ```
 
 ---
