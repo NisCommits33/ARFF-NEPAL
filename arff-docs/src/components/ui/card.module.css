@@ -1,0 +1,126 @@
+/* Card Design System Component */
+
+/* ── Base card ── */
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface, #1E1E33);
+  border: 1px solid var(--border, rgba(245,245,240,.085));
+  border-radius: var(--r-md, 9px);
+  overflow: hidden;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+/* Accent variant — orange left border marks "important / key data" */
+.cardAccent {
+  border-left: 3px solid #E8593C;
+  border-radius: 0 var(--r-md, 9px) var(--r-md, 9px) 0;
+}
+
+/* Ghost variant — transparent, just the border */
+.cardGhost {
+  background: transparent;
+}
+
+/* Link card — pointer cursor, lift on hover */
+.cardLink {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.cardLink:hover {
+  border-color: #E8593C;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ── Image slot (sits above card body, no padding) ── */
+.imageSlot {
+  flex-shrink: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ── Card body (padded content area) ── */
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.25rem;
+  gap: 0.5rem;
+}
+
+/* ── CardImage ── */
+.cardImageWrap {
+  width: 100%;
+  overflow: hidden;
+  background: var(--surface-2, #25253E);
+}
+
+.cardImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 300ms ease;
+}
+
+.cardLink:hover .cardImg {
+  transform: scale(1.03);
+}
+
+/* ── CardIllustration (tinted icon box) ── */
+.illustration {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--r-sm, 6px);
+  flex-shrink: 0;
+}
+
+/* ── CardBadge ── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono, monospace);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  padding: .2em .55em;
+  border-radius: var(--r-xs, 3px);
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+/* ── CardTitle ── */
+.cardTitle {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text, #F5F5F0);
+  margin: 0;
+}
+
+/* ── CardDescription ── */
+.cardDescription {
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: var(--text-muted, #ABABC2);
+  margin: 0;
+  flex: 1;
+}
+
+/* ── CardFooter ── */
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.75rem;
+  margin-top: auto;
+  border-top: 1px solid var(--border, rgba(245,245,240,.085));
+  font-size: 0.8rem;
+  color: var(--text-dim, #74748E);
+}

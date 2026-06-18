@@ -1,0 +1,12 @@
+{
+  "label": "Operations & Procedures",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Operational procedures for emergencies, incident command, airside safety, communications, medical response and personal protective equipment."
+  },
+  "description": "How ARFF crews operate during real incidents and day-to-day duties.",
+  "customProps": {
+    "image": "https://loremflickr.com/400/225/firefighter,rescue?lock=104"
+  }
+}

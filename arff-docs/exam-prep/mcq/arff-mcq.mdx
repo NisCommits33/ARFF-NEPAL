@@ -1,0 +1,167 @@
+---
+id: arff-mcq
+title: ARFF Fundamentals Practice MCQs
+sidebar_label: ARFF Fundamentals MCQs
+description: Mixed practice questions covering fire behaviour, extinguishing agents, RFFS vehicles, rescue equipment, attack strategies, and foam operations, in CAAN exam penalty mode.
+tags: [mcq, practice, arff, caan]
+last_reviewed: 2025-06-01
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+
+# ARFF fundamentals practice MCQs
+
+This practice set covers the **ARFF Fundamentals** section: fire behaviour, extinguishing
+agents, RFFS vehicles, rescue equipment, attack strategies, and foam operations. It is
+configured in **CAAN exam penalty mode** — wrong answers incur a 20% penalty and you may
+choose to skip a question instead of guessing.
+
+A pass requires a score of at least **40%**. Review the explanations after completing the
+quiz to reinforce key concepts before moving to the section pages for deeper detail.
+
+<MCQQuiz
+  topic="arff-mcq-mixed"
+  allowPenaltyMode={true}
+  questions={[
+    {
+      id: "a1",
+      question_text: "What three elements make up the 'fire triangle'?",
+      options: [
+        "A. Heat, fuel, oxidiser",
+        "B. Heat, light, smoke",
+        "C. Pressure, temperature, volume",
+        "D. Fuel, water, foam"
+      ],
+      correct_index: 0,
+      explanation: "The fire triangle consists of heat, fuel, and an oxidiser (typically oxygen) - removing any one of these can extinguish a fire.",
+      icao_reference: "Annex 14, Chapter 9 (extinguishing agents)",
+      difficulty: "easy"
+    },
+    {
+      id: "a2",
+      question_text: "What is the primary extinguishing mechanism of AFFF on a fuel fire?",
+      options: [
+        "A. Chemical chain-breaking reaction only",
+        "B. Forming an aqueous film that suppresses vapours and cools the fuel surface",
+        "C. Freezing the fuel solid",
+        "D. Increasing the fuel's flash point permanently"
+      ],
+      correct_index: 1,
+      explanation: "AFFF forms a floating aqueous film over the fuel surface, suppressing flammable vapours and providing cooling, while the foam blanket excludes oxygen.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-2",
+      difficulty: "medium"
+    },
+    {
+      id: "a3",
+      question_text: "What does an HRET (High Reach Extendable Turret) allow an RFF vehicle to do?",
+      options: [
+        "A. Tow disabled aircraft",
+        "B. Apply agent to elevated areas and penetrate the fuselage for interior application",
+        "C. Refuel aircraft",
+        "D. De-ice runways"
+      ],
+      correct_index: 1,
+      explanation: "An HRET is a boom-mounted, elevating, extendable turret that can reach elevated areas of large aircraft and, on some systems, penetrate the fuselage skin to apply agent inside.",
+      icao_reference: "Annex 14, Chapter 9 (RFF vehicles)",
+      difficulty: "medium"
+    },
+    {
+      id: "a4",
+      question_text: "What is the main purpose of rescue tools such as hydraulic spreaders and cutters?",
+      options: [
+        "A. To extinguish fires directly",
+        "B. To force entry into the aircraft and remove obstructions to enable rescue",
+        "C. To refuel ground vehicles",
+        "D. To measure foam concentration"
+      ],
+      correct_index: 1,
+      explanation: "Hydraulic rescue tools are used to force entry through aircraft doors/fuselage and remove structural obstructions to access and extract occupants.",
+      icao_reference: "Annex 14, Chapter 9 (rescue equipment)",
+      difficulty: "easy"
+    },
+    {
+      id: "a5",
+      question_text: "In an aircraft fire attack, why is initial agent application often directed at establishing an escape path for occupants?",
+      options: [
+        "A. To protect cargo only",
+        "B. To prioritise life safety by suppressing fire along evacuation routes",
+        "C. Escape paths are not a consideration in attack strategy",
+        "D. To reduce fuel consumption of the RFF vehicle"
+      ],
+      correct_index: 1,
+      explanation: "A core attack strategy priority is protecting occupants' escape routes, suppressing fire that threatens evacuation paths before addressing other fire areas.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    },
+    {
+      id: "a6",
+      question_text: "Why must foam application be sustained rather than a single short burst on a large fuel spill fire?",
+      options: [
+        "A. Sustained application is unnecessary; one burst is always sufficient",
+        "B. Foam blankets can break down from heat and physical disruption, requiring replenishment to prevent reignition",
+        "C. Sustained application wastes agent with no benefit",
+        "D. Foam only works if applied for less than one second"
+      ],
+      correct_index: 1,
+      explanation: "Foam blankets degrade over time from heat, wind, and physical disturbance; maintaining the blanket may require continued or repeated application to prevent vapour release and reignition.",
+      icao_reference: "Annex 14, Chapter 9 (extinguishing agents)",
+      difficulty: "medium"
+    },
+    {
+      id: "a7",
+      question_text: "What is a key consideration when selecting a complementary agent (e.g. dry chemical powder) alongside a principal foam agent?",
+      options: [
+        "A. Complementary agents are interchangeable with foam in all situations",
+        "B. Complementary agents are typically used for three-dimensional or running fuel fires and electrical fires where foam may be less effective",
+        "C. Complementary agents should never be used near aircraft",
+        "D. Complementary agents replace the need for water entirely on all fires"
+      ],
+      correct_index: 1,
+      explanation: "Complementary agents like dry chemical powder are effective on three-dimensional fires (e.g. running fuel, spray fires) and certain electrical fires where a foam blanket alone may be insufficient.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-2",
+      difficulty: "hard"
+    },
+    {
+      id: "a8",
+      question_text: "What does 'discharge rate' refer to in the context of RFF vehicles?",
+      options: [
+        "A. The speed at which the vehicle can travel to the runway",
+        "B. The rate at which extinguishing agent can be applied, specified per category in Table 9-2",
+        "C. The rate of fuel consumption by the vehicle's engine",
+        "D. The number of personnel the vehicle can carry"
+      ],
+      correct_index: 1,
+      explanation: "Discharge rate is the rate (e.g. litres per minute) at which the principal agent can be applied, a key Table 9-2 specification that scales with RFF category.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-2",
+      difficulty: "medium"
+    },
+    {
+      id: "a9",
+      question_text: "Why is crew protection (e.g. cab pressurisation/spray systems on RFF vehicles) important during close-approach firefighting?",
+      options: [
+        "A. It is purely a comfort feature with no safety role",
+        "B. It helps protect the crew from radiant heat and smoke while operating close to an intense fire",
+        "C. It is required only for vehicles operating at night",
+        "D. It replaces the need for SCBA entirely"
+      ],
+      correct_index: 1,
+      explanation: "Crew protection systems on RFF vehicles (such as cab cooling/spray systems) help shield personnel from radiant heat and smoke during close-approach operations, complementing but not replacing PPE/SCBA.",
+      icao_reference: "Annex 14, Chapter 9 (RFF vehicles)",
+      difficulty: "hard"
+    },
+    {
+      id: "a10",
+      question_text: "What is the relationship between 'fire behaviour' knowledge (e.g. flashover, BLEVE) and attack strategy decisions?",
+      options: [
+        "A. There is no relationship; attack strategy is purely procedural",
+        "B. Understanding fire behaviour helps crews anticipate hazards (e.g. reignition, explosion risk) and choose safe approach angles and timing",
+        "C. Fire behaviour only matters for structural fires, not aircraft fires",
+        "D. Fire behaviour knowledge is only relevant to fire investigators after the incident"
+      ],
+      correct_index: 1,
+      explanation: "Knowledge of fire behaviour phenomena like flashover and BLEVE informs safe positioning, timing of attack, and awareness of escalation risks during firefighting operations.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "hard"
+    }
+  ]}
+/>

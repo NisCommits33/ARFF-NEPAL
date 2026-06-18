@@ -1,0 +1,201 @@
+---
+id: aircraft-categories
+title: Aircraft Categories
+sidebar_label: Aircraft Categories
+description: ICAO aerodrome reference code letters and how aircraft dimensions determine RFF category requirements.
+tags: [aircraft, classification, icao-code]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/airplane,aviation?lock=1
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# Aircraft categories
+
+## Overview
+
+ICAO classifies aircraft for aerodrome planning purposes primarily through the **Aerodrome
+Reference Code**, a two-element system (a numeric code 1–4 based on reference field length,
+and a letter code A–F based on wingspan and outer main gear wheel span). For RFF purposes, the
+**critical aircraft** — the aircraft type with the largest overall length and fuselage width
+that regularly operates at the aerodrome — directly determines the required RFF category
+(1–10). This page connects aircraft dimensions to the regulatory category system explored
+further in the Regulations section.
+
+## Key Concepts
+
+### Aerodrome Reference Code (ARC)
+
+| Code element | Code 1 | Code 2 | Code 3 | Code 4 |
+|--------------|--------|--------|--------|--------|
+| Reference field length | &lt; 800 m | 800-1,200 m | 1,200-1,800 m | ≥ 1,800 m |
+
+| Letter | Wingspan | Outer main gear wheel span |
+|--------|----------|------------------------------|
+| A | &lt; 15 m | &lt; 4.5 m |
+| B | 15-24 m | 4.5-6 m |
+| C | 24-36 m | 6-9 m |
+| D | 36-52 m | 9-14 m |
+| E | 52-65 m | 9-14 m |
+| F | 65-80 m | 14-16 m |
+
+:::info ICAO Reference
+ICAO Annex 14, Volume I, Chapter 1, Section 1.6 and Table 1-1 define the Aerodrome Reference
+Code based on the Aeroplane Reference Field Length and wingspan/wheel span.
+:::
+
+## From aircraft dimensions to RFF category
+
+While the Aerodrome Reference Code (ARC) governs runway, taxiway, and obstacle clearance
+design, **RFF category is determined separately**, based specifically on:
+
+1. **Overall length** of the critical aircraft (longest aircraft in regular use)
+2. **Maximum fuselage width** of that aircraft
+
+These two dimensions are cross-referenced against ICAO Annex 14 Table 9-1 to determine the
+RFF category (1 through 10), which then drives the agent quantities and discharge rates in
+Table 9-2.
+
+:::warning Safety Critical
+RFF category is based on the **critical aircraft in regular use**, not the largest aircraft
+that has ever landed. An unscheduled diversion by a larger aircraft than the declared
+category supports does not automatically meet RFF requirements — special arrangements or
+NOTAM action may be required.
+:::
+
+## Examples of aircraft groupings
+
+| Approximate category | Example aircraft types | Fuselage width band |
+|----------------------|------------------------|----------------------|
+| Lower categories (1-4) | Regional turboprops, narrow-body short-haul (e.g. ATR 72, smaller jets) | Narrower fuselage |
+| Mid categories (5-7) | Standard narrow-body jets (e.g. A320 family, 737 family) | Standard narrow-body |
+| Higher categories (8-10) | Wide-body aircraft (e.g. A330, 777, A380) | Wide-body fuselage |
+
+These groupings are illustrative — the determining factors remain specific overall length
+and fuselage width values cross-referenced against Table 9-1, not aircraft "type" alone.
+
+## Why both length and width matter
+
+- **Length** affects the size of the area RFF vehicles must cover along the fuselage during
+  an evacuation
+- **Fuselage width** affects the volume of fire that can develop beneath/around the aircraft
+  and the reach required for turrets/HRETs to cover the far side
+
+An aircraft that is very long but narrow may fall into a different category than a shorter
+but wider aircraft — both dimensions must be checked against the table.
+
+## Exam Tips
+
+:::tip Exam Tip
+- RFF category is determined by **overall length AND maximum fuselage width** of the critical
+  aircraft — not wingspan (which is used for the separate Aerodrome Reference Code).
+- The **critical aircraft** is the one in **regular use**, not the largest ever to land.
+- Don't confuse the **Aerodrome Reference Code** (runway/taxiway design, letters A-F) with
+  **RFF category** (1-10, based on length + fuselage width).
+- An unplanned larger-aircraft diversion may require special handling if it exceeds the
+  declared RFF category.
+- Common MCQ trap: assuming a longer aircraft always means a higher RFF category — fuselage
+  width is checked independently and the higher of the two resulting categories applies.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="Aircraft Categories Key Values"
+  rows={[
+    { label: "ARC code range", value: "1-4 (field length)", note: "Numeric element" },
+    { label: "ARC letter range", value: "A-F (wingspan/gear span)", note: "Letter element" },
+    { label: "RFF category range", value: "1-10", note: "Based on length + fuselage width" },
+    { label: "RFF determining factors", value: "Overall length + max fuselage width", note: "ICAO Table 9-1" },
+    { label: "Critical aircraft definition", value: "Largest aircraft in regular use", note: "Not largest ever to land" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="aircraft-categories"
+  questions={[
+    {
+      id: "1",
+      question_text: "What two dimensions of the critical aircraft determine an aerodrome's RFF category?",
+      options: [
+        "A. Wingspan and tail height",
+        "B. Overall length and maximum fuselage width",
+        "C. Number of engines and cruise speed",
+        "D. Maximum takeoff weight and range"
+      ],
+      correct_index: 1,
+      explanation: "ICAO Annex 14 Table 9-1 determines RFF category based on the critical aircraft's overall length and maximum fuselage width.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-1",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "What defines the 'critical aircraft' for RFF category determination?",
+      options: [
+        "A. The largest aircraft that has ever landed at the aerodrome, even once",
+        "B. The largest aircraft in regular use at the aerodrome",
+        "C. The smallest aircraft operating at the aerodrome",
+        "D. Any aircraft involved in a previous incident"
+      ],
+      correct_index: 1,
+      explanation: "The critical aircraft is the largest aircraft type in regular operation, not an aircraft that diverted on a single occasion.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-1",
+      difficulty: "easy"
+    },
+    {
+      id: "3",
+      question_text: "What does the Aerodrome Reference Code letter (A-F) primarily describe?",
+      options: [
+        "A. Fuselage width only",
+        "B. Wingspan and outer main gear wheel span",
+        "C. RFF category directly",
+        "D. Engine type"
+      ],
+      correct_index: 1,
+      explanation: "The ARC letter element is based on wingspan and outer main gear wheel span, used for runway/taxiway design - it is a separate classification from RFF category.",
+      icao_reference: "Annex 14, Chapter 1, Table 1-1",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "If an aircraft larger than the aerodrome's declared RFF category diverts there unexpectedly, what is the implication?",
+      options: [
+        "A. Nothing - RFF category automatically adjusts in real time",
+        "B. The aerodrome may not meet RFF requirements for that aircraft and special arrangements may be needed",
+        "C. The aircraft must remain airborne until RFF category is upgraded",
+        "D. RFF category only applies to scheduled flights"
+      ],
+      correct_index: 1,
+      explanation: "RFF category is based on the critical aircraft in regular use; an unplanned larger diversion may exceed the aerodrome's provisioned RFF capability, requiring special handling.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-1",
+      difficulty: "hard"
+    },
+    {
+      id: "5",
+      question_text: "Why are both length and fuselage width considered separately when determining RFF category?",
+      options: [
+        "A. Because only one of the two values is ever used, whichever is larger numerically",
+        "B. Because a long but narrow aircraft may fall into a different category than a shorter but wider one",
+        "C. Because width determines the ARC code while length determines RFF category exclusively",
+        "D. Both values are irrelevant; only engine count matters"
+      ],
+      correct_index: 1,
+      explanation: "Length and fuselage width independently affect different operational factors (coverage area vs fire volume/reach), so both are checked against Table 9-1 to determine the resulting category.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-1",
+      difficulty: "hard"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [RFF Categories](/docs/regulations/rff-categories)
+- [Response Times](/docs/regulations/response-times)
+- [Airport Certification](/docs/regulations/airport-certification)
+- [RFFS Vehicles](/docs/arff/rffs-vehicles)
+- [Propulsion Types](/docs/aircraft-systems/propulsion-types)

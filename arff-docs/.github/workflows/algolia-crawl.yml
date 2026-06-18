@@ -1,0 +1,19 @@
+name: Algolia Crawl
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for Vercel deployment
+        run: sleep 60
+
+      - name: Trigger Algolia crawler
+        # TODO: Set ALGOLIA_CRAWLER_USER_ID, ALGOLIA_CRAWLER_API_KEY and
+        # ALGOLIA_CRAWLER_ID as repository secrets before enabling this step.
+        run: |
+          curl -X POST "https://crawler.algolia.com/api/1/crawlers/${{ secrets.ALGOLIA_CRAWLER_ID }}/reindex" \
+            -u "${{ secrets.ALGOLIA_CRAWLER_USER_ID }}:${{ secrets.ALGOLIA_CRAWLER_API_KEY }}"

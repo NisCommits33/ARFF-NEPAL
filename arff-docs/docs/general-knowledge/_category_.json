@@ -1,0 +1,12 @@
+{
+  "label": "General Knowledge",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "description": "Background knowledge on Nepal's aviation history, the CAAN organisational structure, and airport codes used across Nepal."
+  },
+  "description": "Contextual knowledge frequently tested in CAAN examinations.",
+  "customProps": {
+    "image": "https://loremflickr.com/400/225/nepal,airport?lock=103"
+  }
+}

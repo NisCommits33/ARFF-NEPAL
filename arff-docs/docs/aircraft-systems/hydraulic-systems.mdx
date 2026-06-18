@@ -1,0 +1,190 @@
+---
+id: hydraulic-systems
+title: Aircraft Hydraulic Systems
+sidebar_label: Hydraulic Systems
+description: Hydraulic system layout, fluid types, and the fire and slip hazards hydraulic fluids present during ARFF response.
+tags: [hydraulics, fluid, hazards]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/hydraulic,machine?lock=5
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# Aircraft hydraulic systems
+
+## Overview
+
+Hydraulic systems power flight controls, landing gear, brakes, spoilers, and cargo doors on
+most transport aircraft. They operate at very high pressure and contain fluids that present
+both fire and slip hazards. ARFF crews encountering a hydraulic leak or fire must recognise
+the fluid type, the pressures involved, and the energised components that may move
+unexpectedly even after engine shutdown.
+
+## Key Concepts
+
+### System pressure and redundancy
+
+Most large transport aircraft use **multiple independent hydraulic systems** (commonly three:
+e.g. "Green," "Blue," "Yellow," or numbered Systems 1/2/3) operating at pressures typically
+between 3,000 and 5,000 psi. This redundancy ensures flight control remains possible even if
+one system fails — but it also means a single damaged aircraft may have multiple
+pressurised systems still active after an accident.
+
+### Hydraulic fluid types
+
+- **Mineral-based fluids (e.g. MIL-H-5606)** — flammable, used historically on many aircraft
+- **Phosphate ester-based fluids (e.g. Skydrol)** — fire-resistant compared to mineral fluids
+  but still combustible under sustained heat and pressure; widely used on modern transport
+  aircraft
+- **Synthetic hydrocarbon fluids** — used on some military and specialty aircraft
+
+:::info ICAO Reference
+ICAO Annex 14, Volume I, Chapter 9 (pre-incident planning guidance) requires RFF familiarity
+with hazardous fluids and systems present on aircraft types serving the aerodrome.
+:::
+
+## Hazards of hydraulic fluid
+
+- **High-pressure injection injury**: A pinhole leak in a system at 3,000+ psi can inject
+  fluid through skin and clothing, causing severe internal injury even without obvious
+  external trauma.
+- **Slip hazard**: Hydraulic fluid spilled on the ramp or inside the cabin creates an
+  extremely slippery surface, hazardous to both crews and evacuating passengers.
+- **Fine mist ignition**: Even "fire-resistant" phosphate ester fluids can ignite when
+  atomised into a fine mist under high pressure near an ignition source (hot brakes, engine
+  exhaust).
+
+:::warning Safety Critical
+Never approach a suspected high-pressure hydraulic leak directly — use indirect means (e.g.
+a tool, not a hand) to assess, and treat any unexplained "spray" near an aircraft as
+potentially injection-hazardous.
+:::
+
+## Stored energy after shutdown
+
+Hydraulic accumulators store pressurised fluid and can retain significant pressure even after
+engines are shut down and electrical power is removed. This means:
+
+- Flight control surfaces, spoilers, and landing gear doors may move unexpectedly
+- Cargo doors and access panels may not be "safe" to force open without first considering
+  residual hydraulic pressure
+
+Crews should treat all hydraulic systems as potentially energised until confirmed otherwise by
+flight crew or maintenance personnel.
+
+## Exam Tips
+
+:::tip Exam Tip
+- Large transport aircraft typically have **multiple independent hydraulic systems** (often
+  3) for redundancy — all may remain pressurised after an accident.
+- Skydrol (phosphate ester) is more **fire-resistant** than older mineral-based fluids, but
+  is not fireproof — fine mist can still ignite.
+- High-pressure hydraulic leaks can cause **injection injuries** — never approach with bare
+  hands.
+- Common MCQ trap: assuming "fire-resistant" hydraulic fluid means "non-flammable" — it is
+  not.
+- **Accumulators** retain pressure after shutdown — moving parts can still activate
+  unexpectedly.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="Hydraulic Systems Key Values"
+  rows={[
+    { label: "Typical system pressure", value: "3,000-5,000 psi", note: "Multiple independent systems" },
+    { label: "Common fluid types", value: "Mineral-based, Skydrol (phosphate ester)", note: "Differing flammability" },
+    { label: "Skydrol flammability", value: "Fire-resistant, not fireproof", note: "Mist can ignite" },
+    { label: "Key personnel hazard", value: "High-pressure injection injury", note: "Avoid bare-hand contact" },
+    { label: "Post-shutdown risk", value: "Accumulators retain pressure", note: "Unexpected movement possible" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="hydraulic-systems"
+  questions={[
+    {
+      id: "1",
+      question_text: "Why do large transport aircraft typically have multiple independent hydraulic systems?",
+      options: [
+        "A. To reduce aircraft weight",
+        "B. To provide redundancy so flight control remains possible if one system fails",
+        "C. To increase fuel efficiency",
+        "D. To simplify maintenance scheduling"
+      ],
+      correct_index: 1,
+      explanation: "Multiple independent hydraulic systems (often three) ensure that flight controls, landing gear, and brakes remain operable even if one system is damaged or fails.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "What is a key characteristic of Skydrol (phosphate ester) hydraulic fluid compared to mineral-based fluids?",
+      options: [
+        "A. It is completely non-flammable under all conditions",
+        "B. It is fire-resistant but can still ignite when atomised into a fine mist",
+        "C. It is used only in piston-engine aircraft",
+        "D. It cannot cause slip hazards"
+      ],
+      correct_index: 1,
+      explanation: "Skydrol is more fire-resistant than older mineral-based fluids but is not fireproof; a fine mist under pressure near an ignition source can still ignite.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    },
+    {
+      id: "3",
+      question_text: "What is the primary danger of a high-pressure hydraulic leak to personnel?",
+      options: [
+        "A. Hearing damage from the noise",
+        "B. Injection injury from fluid penetrating skin",
+        "C. Frostbite from the cold fluid",
+        "D. Electrical shock"
+      ],
+      correct_index: 1,
+      explanation: "Fluid escaping at 3,000+ psi can inject through skin and clothing, causing severe internal injury even without visible external trauma, so leaks should never be approached with bare hands.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "Why should hydraulic systems be treated as potentially energised even after engine shutdown?",
+      options: [
+        "A. Hydraulic fluid continues to be produced after shutdown",
+        "B. Accumulators can retain pressure and cause unexpected movement of surfaces or doors",
+        "C. Shutdown has no effect on hydraulic systems",
+        "D. Hydraulic systems are powered by a separate battery that never depletes"
+      ],
+      correct_index: 1,
+      explanation: "Hydraulic accumulators store pressurised fluid that can remain active after shutdown, potentially causing flight control surfaces, spoilers, or doors to move unexpectedly.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    },
+    {
+      id: "5",
+      question_text: "What hazard does spilled hydraulic fluid create on the ramp or cabin floor?",
+      options: [
+        "A. A significant slip hazard for crews and evacuating passengers",
+        "B. An immediate explosion risk regardless of ignition source",
+        "C. Permanent corrosion of the aircraft structure within seconds",
+        "D. No hazard if the fluid is fire-resistant"
+      ],
+      correct_index: 0,
+      explanation: "Hydraulic fluid creates an extremely slippery surface, posing a fall hazard to firefighters and evacuating passengers regardless of the fluid's flammability rating.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "easy"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Fuel Systems](/docs/aircraft-systems/fuel-systems)
+- [Electrical Systems](/docs/aircraft-systems/electrical-systems)
+- [Hazardous Materials](/docs/aircraft-systems/hazardous-materials)
+- [PPE and BA Sets](/docs/operations/ppe-and-ba-sets)
+- [Emergency Procedures](/docs/operations/emergency-procedures)

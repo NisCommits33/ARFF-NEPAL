@@ -1,0 +1,218 @@
+---
+id: fire-behaviour
+title: Fire Behaviour
+sidebar_label: Fire Behaviour
+description: The fire triangle, fire tetrahedron, classes of fire, and the unique fire dynamics of aviation fuel fires.
+tags: [fire, theory, combustion]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/fire,flame?lock=9
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# Fire Behaviour
+
+## Overview
+
+Fire behaviour is the foundation of all firefighting decision-making. ARFF personnel must
+understand how fire starts, spreads, and can be extinguished in order to select the correct
+agent, tactic, and approach during an aircraft fire emergency. Aviation fuel fires behave
+differently from structural fires due to the volume of fuel involved, rapid fire growth rate,
+and the radiant heat hazard to occupants attempting to evacuate. This knowledge underpins ICAO
+Annex 14 requirements for extinguishing agent quantities and discharge rates.
+
+## Key Concepts
+
+### The fire triangle and fire tetrahedron
+
+Combustion requires three elements arranged in the classic **fire triangle**:
+
+1. **Fuel** — a combustible material (solid, liquid, or gas)
+2. **Heat** — sufficient energy to raise the fuel to its ignition temperature
+3. **Oxygen** — typically atmospheric oxygen (usually above 16% concentration)
+
+Modern fire science adds a fourth element, forming the **fire tetrahedron**:
+
+4. **Chemical chain reaction** — the self-sustaining exothermic reaction that propagates
+   combustion
+
+Removing any one of these four elements extinguishes the fire. This is the basis for every
+extinguishing method:
+
+- **Cooling** — removes heat (e.g. water)
+- **Smothering/Starving** — removes oxygen or fuel (e.g. foam blanket, fuel shut-off)
+- **Chain-breaking** — interrupts the chemical reaction (e.g. Halotron, dry chemical)
+
+### Classes of fire
+
+| Class | Fuel type | Typical ARFF relevance |
+|-------|-----------|------------------------|
+| Class A | Ordinary combustibles (wood, paper, cabin furnishings, insulation) | Cabin interior fires |
+| Class B | Flammable liquids and gases (Jet A-1, AvGas, hydraulic fluid) | Fuel spill/pool fires — primary ARFF concern |
+| Class C | Energised electrical equipment | Avionics bays, battery fires |
+| Class D | Combustible metals (magnesium alloy wheels, titanium components) | Wheel/brake fires on some aircraft |
+| Class F/K | Cooking oils and fats | Galley fires |
+
+:::info ICAO Reference
+ICAO Annex 14, Volume I, Chapter 9 (Emergency and Other Services) establishes the requirement for
+RFF services and the extinguishing agents that must be available, based on the fire
+characteristics of aviation fuel (Class B) fires.
+:::
+
+## Aviation fuel fire dynamics
+
+Aviation fuel fires — principally involving **Jet A-1 kerosene** — exhibit specific
+characteristics that drive RFF response planning:
+
+- **Rapid fire growth**: A fuel spill under a wide-body aircraft can reach maximum intensity
+  within seconds to a few minutes of ignition.
+- **High radiant heat**: Pool fires produce intense radiant heat that can incapacitate
+  occupants and crew at significant distances, driving the **3-minute response time**
+  requirement so crews can establish a survivable evacuation path before cabin burn-through.
+- **Three-dimensional fire**: Running fuel fires, fires under wings, and fires involving
+  pressurised fuel lines create fires that spread in multiple directions simultaneously.
+- **Re-ignition risk**: Hot wreckage, hot engine components, and residual fuel vapour can
+  re-ignite an extinguished fire if a vapour-sealing foam blanket is not maintained.
+
+### Heat transfer mechanisms
+
+- **Conduction** — heat transfer through direct contact (e.g. through aircraft skin to
+  interior)
+- **Convection** — heat transfer via moving hot gases and smoke (major cause of fire spread
+  through fuselage)
+- **Radiation** — heat transfer via electromagnetic waves; the dominant hazard to personnel
+  and evacuating passengers near a fuel fire
+
+:::warning Safety Critical
+Radiant heat from a large fuel pool fire can cause second-degree burns to exposed skin within
+seconds at distances that may seem "safe." Crews must always approach from upwind and
+up-slope, applying agent before closing distance.
+:::
+
+## Fire growth stages
+
+1. **Ignition** — the initial combustion event
+2. **Growth** — fire intensifies as it involves more fuel and generates more heat
+3. **Fully developed** — maximum heat release rate; in a confined space this may follow
+   **flashover** (near-simultaneous ignition of all combustible surfaces due to radiant heat)
+4. **Decay** — fuel is consumed and the fire intensity decreases
+
+Aircraft fuel spill fires generally skip the slow growth phase seen in structural fires —
+they can be "fully developed" almost immediately, which is why discharge rate (not just total
+agent quantity) is so heavily regulated.
+
+## Exam Tips
+
+:::tip Exam Tip
+- The fire **tetrahedron** has 4 components: fuel, heat, oxygen, chemical chain reaction —
+  not just the 3-sided "triangle."
+- Aviation fuel (Jet A-1) fires are **Class B** fires.
+- **Radiant heat**, not flame contact, is the primary hazard to evacuating passengers.
+- A common MCQ trap: confusing "smothering" (removes oxygen) with "cooling" (removes heat) —
+  foam does both by forming a vapour-sealing blanket AND cooling the fuel surface.
+- Know the difference between **flashover** (sudden full-room ignition from radiant heat) and
+  **backdraft** (explosive ignition when oxygen is reintroduced to a superheated,
+  oxygen-starved space).
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="Fire Behaviour Key Values"
+  rows={[
+    { label: "Fire triangle elements", value: "3", note: "Fuel, Heat, Oxygen" },
+    { label: "Fire tetrahedron elements", value: "4", note: "Adds chemical chain reaction" },
+    { label: "Aviation fuel fire class", value: "Class B", note: "Flammable liquid" },
+    { label: "Dominant heat hazard to occupants", value: "Radiation", note: "Not conduction/convection" },
+    { label: "Primary aviation fuel", value: "Jet A-1", note: "Kerosene-based" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="fire-behaviour"
+  questions={[
+    {
+      id: "1",
+      question_text: "Which four elements make up the fire tetrahedron?",
+      options: [
+        "A. Fuel, Heat, Oxygen, Smoke",
+        "B. Fuel, Heat, Oxygen, Chemical chain reaction",
+        "C. Fuel, Heat, Pressure, Oxygen",
+        "D. Heat, Smoke, Oxygen, Fuel vapour"
+      ],
+      correct_index: 1,
+      explanation: "The fire tetrahedron extends the fire triangle (fuel, heat, oxygen) by adding the self-sustaining chemical chain reaction, which chain-breaking agents like Halotron interrupt.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.2",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "What classification applies to a Jet A-1 fuel spill fire?",
+      options: [
+        "A. Class A",
+        "B. Class B",
+        "C. Class C",
+        "D. Class D"
+      ],
+      correct_index: 1,
+      explanation: "Jet A-1 is a flammable liquid, making any spill fire a Class B fire — the primary fire type ARFF services are sized to combat.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.2",
+      difficulty: "easy"
+    },
+    {
+      id: "3",
+      question_text: "Why is the 3-minute RFF response time critical during a fuel pool fire under an aircraft fuselage?",
+      options: [
+        "A. To allow time for the control tower to issue clearance",
+        "B. To establish a survivable evacuation path before radiant heat causes fuselage burn-through",
+        "C. To allow the fuel to burn off naturally",
+        "D. To comply with airline insurance requirements"
+      ],
+      correct_index: 1,
+      explanation: "Radiant heat from a fuel pool fire can cause cabin burn-through within minutes, so RFF must reach the aircraft and begin agent application quickly to protect the evacuation route.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.1.12",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "Which heat transfer mechanism poses the greatest danger to passengers evacuating near a large fuel fire?",
+      options: [
+        "A. Conduction",
+        "B. Convection",
+        "C. Radiation",
+        "D. Sublimation"
+      ],
+      correct_index: 2,
+      explanation: "Radiant heat travels through air without direct contact and can cause severe burns at distances that appear safe, making it the dominant hazard near fuel pool fires.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.2",
+      difficulty: "medium"
+    },
+    {
+      id: "5",
+      question_text: "How does AFFF foam extinguish a Class B fuel fire?",
+      options: [
+        "A. By chain-breaking only",
+        "B. By cooling and smothering via a vapour-sealing blanket",
+        "C. By increasing oxygen concentration at the fuel surface",
+        "D. By converting fuel to a non-combustible solid"
+      ],
+      correct_index: 1,
+      explanation: "AFFF (Aqueous Film-Forming Foam) forms a blanket over the fuel surface that excludes oxygen, suppresses vapour release, and cools the fuel — addressing multiple sides of the fire tetrahedron simultaneously.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.2.3",
+      difficulty: "medium"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Extinguishing Agents](/docs/arff/extinguishing-agents)
+- [Foam Operations](/docs/arff/foam-operations)
+- [Attack Strategies](/docs/arff/attack-strategies)
+- [RFF Categories](/docs/regulations/rff-categories)
+- [Response Times](/docs/regulations/response-times)

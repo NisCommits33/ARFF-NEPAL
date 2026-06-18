@@ -1,0 +1,197 @@
+---
+id: emergency-procedures
+title: Emergency Procedures
+sidebar_label: Emergency Procedures
+description: Standard categories of aircraft emergencies, alerting phases, and the initial ARFF response sequence.
+tags: [emergency, alerting, procedures]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/emergency,siren?lock=18
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# Emergency procedures
+
+## Overview
+
+A consistent, well-rehearsed sequence of actions following notification of an aircraft
+emergency is fundamental to effective ARFF response. This includes understanding the
+standard alerting categories used by air traffic control, the immediate actions RFFS must
+take on receiving an alert, and the general response sequence from notification through to
+stand-down.
+
+## Key Concepts
+
+### Standard emergency alert categories
+
+Air traffic services typically classify aircraft emergencies into categories that determine
+the level of RFFS response:
+
+- **Local Standby** — an indication of a possible problem with an aircraft, but no
+  immediate danger apparent (e.g. minor technical issue); RFFS moves to a state of readiness
+- **Full Emergency** — an aircraft approaching the aerodrome is, or is suspected to be, in
+  such trouble that there is danger of an accident; RFFS proceeds to pre-positioned
+  standby locations
+- **Aircraft Accident** — an aircraft accident has occurred on or in the vicinity of the
+  aerodrome; full RFFS response is dispatched immediately
+
+:::info ICAO Reference
+ICAO Annex 14, Volume I, Chapter 9 (pre-incident planning) and associated ICAO guidance
+(Airport Services Manual, Part 1) describe standard emergency alert categories and RFFS
+response expectations for each.
+:::
+
+## Initial RFFS response sequence
+
+On receiving an alert, RFFS personnel generally:
+
+1. **Don PPE** appropriate to the expected hazard
+2. **Move to vehicles** and proceed to the briefed location (standby point or accident site)
+3. **Establish communications** with air traffic control / fire control room for updates
+4. **Position vehicles** for optimal coverage of the aircraft, considering wind direction,
+   escape routes, and access for additional resources
+5. **Assess the situation** on arrival before committing to firefighting/rescue actions,
+   where time permits
+
+:::warning Safety Critical
+For a **Full Emergency**, RFFS should be positioned and ready *before* the aircraft lands
+where possible — waiting until after touchdown to begin moving significantly increases
+response time and may exceed the response time objective.
+:::
+
+## Positioning considerations
+
+When positioning for a Full Emergency or responding to an accident, crews should consider:
+
+- **Upwind/crosswind positioning** where possible, to avoid smoke and fume exposure and to
+  allow agent application without crews working through smoke
+- **Escape routes** for occupants evacuating the aircraft — avoid blocking emergency exit
+  paths with vehicles
+- **Access for follow-up resources** — ambulances, additional RFF vehicles, mutual aid units
+
+## Stand-down procedures
+
+An incident is not over once visible fire is extinguished. Stand-down should only occur once
+the Incident Commander confirms:
+
+- No remaining fire or reignition risk (including monitoring for hot spots)
+- All casualties accounted for and handed over to medical services
+- Hazardous materials/aircraft systems hazards addressed or contained
+- Scene handover arrangements (e.g. to investigators, security) are in place
+
+## Exam Tips
+
+:::tip Exam Tip
+- Know the **three standard alert categories**: Local Standby, Full Emergency, Aircraft
+  Accident — and the differing RFFS response to each.
+- For a **Full Emergency**, RFFS should be positioned and ready *before* touchdown where
+  possible.
+- Positioning should consider **wind direction** (avoid smoke), **escape routes** (don't
+  block evacuees), and **access for follow-up resources**.
+- **Stand-down** requires confirmation of no reignition risk, casualties accounted for, and
+  scene handover arranged — not just "no visible flames."
+- Common MCQ trap: treating "Local Standby" and "Full Emergency" as the same response level —
+  Local Standby is a lower readiness state without immediate pre-positioning.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="Emergency Procedures Key Values"
+  rows={[
+    { label: "Alert categories", value: "Local Standby, Full Emergency, Aircraft Accident", note: "Increasing response levels" },
+    { label: "Full Emergency positioning", value: "Before touchdown where possible", note: "Reduces response time" },
+    { label: "Positioning priority", value: "Upwind/crosswind, clear escape routes", note: "Smoke avoidance + evacuee safety" },
+    { label: "Stand-down authority", value: "Incident Commander", note: "Confirms no reignition risk" },
+    { label: "Initial RFFS action on alert", value: "Don PPE, move to vehicles, establish comms", note: "Before positioning" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="emergency-procedures"
+  questions={[
+    {
+      id: "1",
+      question_text: "What does a 'Full Emergency' alert indicate?",
+      options: [
+        "A. An aircraft has a minor technical issue with no apparent danger",
+        "B. An aircraft approaching the aerodrome is, or is suspected to be, in such trouble that there is danger of an accident",
+        "C. An aircraft accident has already occurred",
+        "D. A scheduled training exercise is beginning"
+      ],
+      correct_index: 1,
+      explanation: "Full Emergency indicates an approaching aircraft is suspected to be in danger of an accident, prompting RFFS to proceed to pre-positioned standby locations before landing.",
+      icao_reference: "ICAO Airport Services Manual, Part 1",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "Why should RFFS be positioned and ready before an aircraft lands during a Full Emergency, where possible?",
+      options: [
+        "A. To save fuel",
+        "B. Waiting until after touchdown significantly increases response time and may exceed the response time objective",
+        "C. It is purely a tradition with no operational benefit",
+        "D. Pre-positioning is only relevant for cargo aircraft"
+      ],
+      correct_index: 1,
+      explanation: "Pre-positioning before landing minimizes the time needed to reach the aircraft if an accident occurs on landing, helping meet the response time objective.",
+      icao_reference: "Annex 14, Chapter 9 (response time)",
+      difficulty: "medium"
+    },
+    {
+      id: "3",
+      question_text: "Why is wind direction important when positioning RFF vehicles at an aircraft fire?",
+      options: [
+        "A. It has no operational significance",
+        "B. Upwind/crosswind positioning avoids smoke and fume exposure and supports effective agent application",
+        "C. Vehicles must always approach from directly downwind",
+        "D. Wind direction only matters for helicopter operations"
+      ],
+      correct_index: 1,
+      explanation: "Positioning upwind or crosswind keeps crews out of smoke and fumes and allows agent to be applied effectively without working through obscured visibility.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "What must be confirmed before an Incident Commander authorises stand-down?",
+      options: [
+        "A. Only that visible flames are no longer present",
+        "B. No reignition risk, casualties accounted for, hazards addressed, and scene handover arranged",
+        "C. That the airline has issued a press statement",
+        "D. That all passengers have boarded a replacement aircraft"
+      ],
+      correct_index: 1,
+      explanation: "Stand-down requires confirmation of no remaining fire/reignition risk, casualty accountability, hazard mitigation, and scene handover arrangements - not merely the absence of visible flames.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    },
+    {
+      id: "5",
+      question_text: "When positioning vehicles at an aircraft accident, why should escape routes for evacuees be kept clear?",
+      options: [
+        "A. Escape routes are not a consideration for RFFS",
+        "B. Blocking evacuation paths with vehicles can endanger occupants trying to exit the aircraft",
+        "C. Escape routes are only relevant to air traffic control",
+        "D. Vehicles must always park directly in front of emergency exits for security"
+      ],
+      correct_index: 1,
+      explanation: "Vehicle positioning must avoid obstructing emergency exit paths and evacuation slides, ensuring occupants can safely move away from the aircraft.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Incident Command](/docs/operations/incident-command)
+- [Attack Strategies](/docs/arff/attack-strategies)
+- [Communication](/docs/operations/communication)
+- [Airside Safety](/docs/operations/airside-safety)
+- [Response Times](/docs/regulations/response-times)

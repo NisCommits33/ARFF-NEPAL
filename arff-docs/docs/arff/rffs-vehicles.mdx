@@ -1,0 +1,201 @@
+---
+id: rffs-vehicles
+title: RFFS Vehicles
+sidebar_label: RFFS Vehicles
+description: Rescue and firefighting vehicle types, performance criteria, and onboard agent capacities used in ARFF operations.
+tags: [vehicles, equipment, rffs]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/firetruck?lock=12
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# RFFS vehicles
+
+## Overview
+
+Rescue and Firefighting Service (RFFS) vehicles — commonly called crash tenders or Aircraft
+Rescue and Firefighting Vehicles (ARFFVs) — are purpose-built to deliver large volumes of
+extinguishing agent at high flow rates across rough terrain, often off paved surfaces, within
+the regulated response time. Vehicle specifications, water/foam capacity, and discharge
+performance are directly tied to an aerodrome's RFF category and are core CAAN Level 5 exam
+material.
+
+## Key Concepts
+
+### Vehicle classifications
+
+ARFF vehicles are generally grouped by role:
+
+- **Major foam tenders** — large-capacity vehicles (1,500–12,000+ litres of water/premix)
+  carrying the bulk of the principal agent, typically equipped with a roof turret monitor and
+  often a bumper turret/UHPS (Ultra High Pressure System) for rapid penetration of aircraft
+  skin.
+- **Rapid Intervention Vehicles (RIVs)** — smaller, faster vehicles carrying a limited agent
+  load, deployed first to begin knockdown before major tenders arrive.
+- **Support/utility vehicles** — carry rescue equipment, additional crew, breathing apparatus,
+  medical equipment, and command resources.
+
+### Performance criteria
+
+ICAO Annex 14 sets minimum performance standards for major foam tenders:
+
+- **Acceleration**: reach 80 km/h within 25 seconds from a standing start (varies slightly by
+  category but commonly cited as the benchmark)
+- **Cross-country capability**: must traverse the rescue and firefighting access roads and
+  graded areas adjacent to runways in all weather conditions
+- **Discharge while moving**: turrets must be capable of discharging foam while the vehicle is
+  in motion ("on-the-move" capability)
+
+:::info ICAO Reference
+ICAO Annex 14, Volume I, Chapter 9, Section 9.2.13–9.2.32 covers RFF vehicle characteristics,
+including performance, agent capacity, and equipment carried.
+:::
+
+## Agent discharge systems
+
+Modern major foam tenders typically carry three complementary discharge systems:
+
+1. **Roof turret monitor** — primary firefighting weapon, capable of discharging foam at
+   high flow rates (often 4,000–10,000+ L/min) over significant range
+2. **Bumper turret / High Reach Extendable Turret (HRET)** — used to deliver agent directly
+   into the fuselage at height, particularly for wide-body aircraft fires, often via a
+   piercing nozzle
+3. **Handlines** — for close-quarters application, interior fires, and mop-up operations
+
+### Crew and staffing on vehicles
+
+Vehicle staffing varies by aerodrome RFF category but typically includes a driver/operator and
+one or more firefighters capable of operating turrets, handlines, and rescue tools. Larger
+categories require multiple major foam tenders operating simultaneously to meet discharge rate
+requirements.
+
+:::warning Safety Critical
+Major foam tenders are heavy vehicles operating at speed across uneven terrain. Rollover risk
+increases significantly during high-speed turns with a full water/foam load — driver training
+on loaded-vehicle dynamics is mandatory.
+:::
+
+## Vehicle agent capacity and category linkage
+
+The number and capacity of vehicles an aerodrome must provide is determined by its RFF
+category (1–10), which is itself derived from the critical aircraft's length and fuselage
+width. Higher categories require not just more total agent, but often a greater **number of
+vehicles** to ensure the discharge rate (litres per minute) can be sustained even if one
+vehicle becomes unavailable.
+
+## Exam Tips
+
+:::tip Exam Tip
+- Major foam tenders must reach **80 km/h within 25 seconds** — a frequently tested
+  acceleration benchmark.
+- "On-the-move" discharge capability is a defining feature of major foam tenders.
+- HRET (High Reach Extendable Turret) is specifically valuable for **wide-body aircraft**
+  fires where the fuselage is too high for roof turrets to penetrate effectively.
+- Common MCQ trap: confusing RIVs (fast, limited capacity, first response) with major foam
+  tenders (slower to mobilise but carry bulk agent).
+- The number of vehicles required scales with RFF **category**, not just total agent volume —
+  redundancy matters.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="RFFS Vehicles Key Values"
+  rows={[
+    { label: "Acceleration benchmark", value: "0-80 km/h in 25s", note: "Major foam tenders" },
+    { label: "Major tender capacity range", value: "1,500-12,000+ L", note: "Water/premix" },
+    { label: "Typical turret flow rate", value: "4,000-10,000+ L/min", note: "Roof turret" },
+    { label: "HRET use case", value: "Wide-body fuselage penetration", note: "High Reach Extendable Turret" },
+    { label: "Discharge while moving", value: "Required", note: "On-the-move capability" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="rffs-vehicles"
+  questions={[
+    {
+      id: "1",
+      question_text: "What is the commonly cited acceleration benchmark for major foam tenders?",
+      options: [
+        "A. 0-60 km/h in 60 seconds",
+        "B. 0-80 km/h in 25 seconds",
+        "C. 0-100 km/h in 10 seconds",
+        "D. 0-40 km/h in 15 seconds"
+      ],
+      correct_index: 1,
+      explanation: "ICAO performance standards require major foam tenders to accelerate to 80 km/h within approximately 25 seconds from a standing start, enabling rapid response across the aerodrome.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.2.22",
+      difficulty: "medium"
+    },
+    {
+      id: "2",
+      question_text: "What is the primary purpose of a Rapid Intervention Vehicle (RIV)?",
+      options: [
+        "A. To carry the largest possible foam load",
+        "B. To begin fire knockdown quickly before major foam tenders arrive",
+        "C. To transport injured passengers to hospital",
+        "D. To refuel major foam tenders on scene"
+      ],
+      correct_index: 1,
+      explanation: "RIVs are smaller and faster than major foam tenders, allowing an initial knockdown attempt while larger vehicles with bulk agent capacity are still en route.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.2.20",
+      difficulty: "easy"
+    },
+    {
+      id: "3",
+      question_text: "Why is a High Reach Extendable Turret (HRET) particularly valuable for wide-body aircraft incidents?",
+      options: [
+        "A. It reduces the vehicle's water consumption",
+        "B. It allows agent to be discharged directly into the fuselage at height via a piercing nozzle",
+        "C. It replaces the need for handlines entirely",
+        "D. It is only used for taxiway lighting repairs"
+      ],
+      correct_index: 1,
+      explanation: "HRETs can reach over the fuselage of large aircraft and pierce the skin to deliver foam directly into cabin areas, which roof turrets alone cannot achieve on tall aircraft.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.2.26",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "Why must major foam tenders be capable of 'on-the-move' discharge?",
+      options: [
+        "A. To comply with noise abatement procedures",
+        "B. To allow continuous agent application while repositioning around an incident",
+        "C. To reduce fuel consumption during transit",
+        "D. To enable remote operation without a driver"
+      ],
+      correct_index: 1,
+      explanation: "On-the-move discharge allows crews to apply foam continuously while manoeuvring the vehicle into an optimal position, avoiding gaps in agent application.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.2.24",
+      difficulty: "medium"
+    },
+    {
+      id: "5",
+      question_text: "What primarily determines the number of RFF vehicles an aerodrome must provide?",
+      options: [
+        "A. The number of runways only",
+        "B. The aerodrome's RFF category, derived from the critical aircraft",
+        "C. The age of the existing fleet",
+        "D. The number of airlines operating at the aerodrome"
+      ],
+      correct_index: 1,
+      explanation: "RFF category determines minimum agent quantities and discharge rates, which in turn dictate how many vehicles (and of what capacity) are required to provide redundancy and meet response standards.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-2",
+      difficulty: "medium"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Extinguishing Agents](/docs/arff/extinguishing-agents)
+- [Rescue Equipment](/docs/arff/rescue-equipment)
+- [RFF Categories](/docs/regulations/rff-categories)
+- [Response Times](/docs/regulations/response-times)
+- [Attack Strategies](/docs/arff/attack-strategies)

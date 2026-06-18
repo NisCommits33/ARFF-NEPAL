@@ -1,0 +1,198 @@
+---
+id: airside-safety
+title: Airside Safety
+sidebar_label: Airside Safety
+description: Hazards and safe practices for RFFS personnel operating on the airside movement area, including FOD, jet blast, and vehicle driving permits.
+tags: [airside, fod, jet-blast, driving-permit]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/airport,runway?lock=16
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# Airside safety
+
+## Overview
+
+The **airside** (or movement area) of an aerodrome — runways, taxiways, and aprons — is a
+high-hazard environment shared by aircraft, vehicles, and personnel. RFFS personnel spend
+significant time operating in this environment, both during routine familiarisation and
+during emergency response, and must understand the specific hazards of airside operations:
+jet blast, foreign object debris (FOD), vehicle/aircraft conflicts, and the radio discipline
+required to operate safely near active runways.
+
+## Key Concepts
+
+### Jet blast and propeller/rotor wash
+
+Aircraft engines produce powerful exhaust ("jet blast") that can:
+
+- Overturn light vehicles or knock personnel off their feet at surprising distances behind
+  an aircraft
+- Propel loose debris (FOD) at high velocity, creating secondary hazards
+- Affect nearby parked aircraft or equipment
+
+RFFS personnel and vehicle operators must maintain safe clearance distances behind aircraft
+with engines running, particularly large jet aircraft at high power settings.
+
+### Foreign Object Debris (FOD)
+
+FOD — any object found in an inappropriate location on the airside that has the potential to
+cause damage — includes items like loose hardware, luggage tags, wildlife remains, and
+construction debris. FOD can be:
+
+- Ingested by engines, causing catastrophic engine damage
+- A puncture hazard for aircraft and vehicle tyres
+
+RFFS personnel should report FOD observed during normal operations and avoid creating FOD
+themselves (e.g. securing loose equipment on vehicles).
+
+:::info ICAO Reference
+ICAO Annex 14, Volume I, Chapter 9 (apron management services) and Chapter 2 (movement area)
+address airside safety considerations including FOD control and vehicle operations.
+:::
+
+## Driving on the movement area
+
+Operating a vehicle on the movement area (runways, taxiways, aprons) requires:
+
+- An **airside driving permit**, issued after training on local procedures, radio
+  communications, and route knowledge
+- Strict adherence to **radio discipline** — read-backs of ATC clearances, use of correct
+  callsigns and phraseology
+- Awareness of **runway incursion** risks — never crossing a runway holding point without
+  explicit clearance
+
+:::warning Safety Critical
+A vehicle entering a runway without clearance is a **runway incursion** — a serious safety
+event that can result in collision with landing or departing aircraft. RFFS vehicles
+responding to an emergency must still obtain appropriate clearance or follow pre-briefed
+emergency access procedures defined in local instructions — "blue light" urgency does not
+remove the need for safe coordination with ATC.
+:::
+
+## Vehicle positioning near aircraft
+
+When approaching an aircraft (whether for an emergency or routine purposes):
+
+- Approach from a position visible to the flight crew, generally avoiding direct approach
+  from directly ahead or behind where engines are running
+- Maintain awareness of engine intake and exhaust zones
+- Use hand signals or radio as appropriate where verbal communication is impractical
+
+## Exam Tips
+
+:::tip Exam Tip
+- **Jet blast** can overturn vehicles or knock down personnel at significant distances behind
+  large aircraft at high power — maintain safe clearance.
+- **FOD** (Foreign Object Debris) is an engine ingestion and tyre puncture hazard — report it,
+  and avoid creating it.
+- An **airside driving permit** with radio discipline training is required to operate vehicles
+  on the movement area.
+- A **runway incursion** (entering a runway without clearance) is a serious safety event —
+  emergency vehicles still need appropriate clearance/coordination, not just urgency.
+- Common MCQ trap: assuming RFF "blue light" status overrides the need for ATC coordination
+  when crossing runways — pre-briefed emergency access procedures still apply.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="Airside Safety Key Values"
+  rows={[
+    { label: "Jet blast hazard", value: "Can overturn vehicles, knock down personnel", note: "Maintain clearance behind aircraft" },
+    { label: "FOD definition", value: "Foreign Object Debris", note: "Engine ingestion/tyre puncture hazard" },
+    { label: "Movement area driving", value: "Requires airside driving permit", note: "Radio discipline training" },
+    { label: "Runway incursion", value: "Entering runway without clearance", note: "Serious safety event" },
+    { label: "Emergency vehicle access", value: "Still requires coordination/clearance", note: "Per local procedures" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="airside-safety"
+  questions={[
+    {
+      id: "1",
+      question_text: "What hazard does jet blast pose to RFFS personnel and vehicles?",
+      options: [
+        "A. None - jet blast only affects birds",
+        "B. It can overturn light vehicles or knock personnel off their feet at significant distances behind an aircraft",
+        "C. It only affects the aircraft itself, not the surrounding area",
+        "D. Jet blast is a hazard only when engines are shut down"
+      ],
+      correct_index: 1,
+      explanation: "Engine exhaust from aircraft at high power can be powerful enough to overturn vehicles or injure personnel well behind the aircraft, requiring safe clearance distances.",
+      icao_reference: "Annex 14, Chapter 9 (apron management)",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "What is Foreign Object Debris (FOD) and why is it a concern?",
+      options: [
+        "A. Decorative airport signage with no safety relevance",
+        "B. Any object in an inappropriate airside location that can be ingested by engines or puncture tyres",
+        "C. A type of aircraft fuel additive",
+        "D. A category of approved ground support equipment"
+      ],
+      correct_index: 1,
+      explanation: "FOD includes any debris on the movement area that can cause engine damage through ingestion or puncture aircraft/vehicle tyres, posing significant safety risks.",
+      icao_reference: "Annex 14, Chapter 9 (apron management)",
+      difficulty: "easy"
+    },
+    {
+      id: "3",
+      question_text: "What is required before a person may drive a vehicle on the aerodrome movement area?",
+      options: [
+        "A. Nothing - any valid road driving licence is sufficient",
+        "B. An airside driving permit, including training on local procedures and radio discipline",
+        "C. Only verbal permission from a colleague",
+        "D. A commercial pilot's licence"
+      ],
+      correct_index: 1,
+      explanation: "Operating on the movement area requires an airside driving permit obtained through training covering local procedures, routes, and radio communication discipline.",
+      icao_reference: "Annex 14, Chapter 2 (movement area)",
+      difficulty: "easy"
+    },
+    {
+      id: "4",
+      question_text: "What is a 'runway incursion'?",
+      options: [
+        "A. A scheduled runway inspection",
+        "B. A vehicle or aircraft entering a runway without appropriate clearance, risking collision",
+        "C. A type of aircraft maintenance procedure",
+        "D. A weather phenomenon affecting runway surfaces"
+      ],
+      correct_index: 1,
+      explanation: "A runway incursion occurs when a vehicle, person, or aircraft enters a runway without clearance, creating a serious risk of collision with landing or departing aircraft.",
+      icao_reference: "Annex 14, Chapter 2 (movement area)",
+      difficulty: "medium"
+    },
+    {
+      id: "5",
+      question_text: "Does an RFFS vehicle responding to an emergency need ATC coordination to cross a runway?",
+      options: [
+        "A. No, emergency urgency overrides all coordination requirements",
+        "B. Yes - pre-briefed emergency access procedures and coordination with ATC still apply",
+        "C. Only during daylight hours",
+        "D. Only if the runway is officially closed"
+      ],
+      correct_index: 1,
+      explanation: "Even responding to an emergency, RFFS vehicles must follow pre-briefed emergency access procedures and coordinate with ATC to avoid creating a runway incursion and collision risk.",
+      icao_reference: "Annex 14, Chapter 2 (movement area)",
+      difficulty: "hard"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Communication](/docs/operations/communication)
+- [Emergency Procedures](/docs/operations/emergency-procedures)
+- [Incident Command](/docs/operations/incident-command)
+- [Propulsion Types](/docs/aircraft-systems/propulsion-types)
+- [RFFS Vehicles](/docs/arff/rffs-vehicles)

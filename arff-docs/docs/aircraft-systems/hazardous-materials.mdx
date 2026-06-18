@@ -1,0 +1,204 @@
+---
+id: hazardous-materials
+title: Hazardous Materials
+sidebar_label: Hazardous Materials
+description: Dangerous goods commonly carried on aircraft, ICAO Technical Instructions labelling, and ARFF response considerations for hazmat incidents.
+tags: [hazmat, dangerous-goods, icao]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/hazmat,warning?lock=4
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# Hazardous materials
+
+## Overview
+
+Aircraft routinely carry **dangerous goods** in cargo holds — from lithium batteries and
+flammable liquids to compressed gases and radioactive materials — under strict packaging and
+documentation rules. During an accident or incident, ARFF crews must be able to recognise
+dangerous goods labelling, understand the general hazard classes, and know how to obtain
+cargo manifest information quickly to adjust their response.
+
+## Key Concepts
+
+### ICAO Technical Instructions and the 9 hazard classes
+
+The ICAO Technical Instructions for the Safe Transport of Dangerous Goods by Air define nine
+hazard classes, several with subdivisions:
+
+| Class | Hazard type |
+|-------|-------------|
+| 1 | Explosives |
+| 2 | Gases (flammable, non-flammable, toxic) |
+| 3 | Flammable liquids |
+| 4 | Flammable solids, substances liable to spontaneous combustion, water-reactive substances |
+| 5 | Oxidising substances and organic peroxides |
+| 6 | Toxic and infectious substances |
+| 7 | Radioactive material |
+| 8 | Corrosive substances |
+| 9 | Miscellaneous dangerous goods (includes lithium batteries) |
+
+:::info ICAO Reference
+The ICAO Technical Instructions for the Safe Transport of Dangerous Goods by Air (Doc 9284)
+define classification, labelling, packaging, and quantity limits for dangerous goods carried
+on aircraft.
+:::
+
+## Recognising dangerous goods labels
+
+Dangerous goods packages display diamond-shaped hazard class labels with standardised colours
+and pictograms (e.g. flame symbol for flammables, skull-and-crossbones for toxics,
+trefoil for radioactive). ARFF crews are not expected to memorise every label variant, but
+should recognise that:
+
+- Labels indicate the **primary hazard class** of the contents
+- A package may display **multiple labels** if it has subsidiary hazards
+- The **cargo manifest/NOTOC** (Notification to Captain) lists all dangerous goods on board,
+  their UN numbers, quantities, and stowage location — this document is critical for incident
+  response and should be requested as early as possible
+
+## Class 9 — Lithium batteries
+
+Lithium batteries are classified as Class 9 dangerous goods and are now carried in enormous
+volumes as cargo (bulk shipments) and within passenger baggage (devices). As discussed in
+Electrical Systems, lithium battery fires involve thermal runaway, toxic gas venting, and
+reignition risk — cargo compartment lithium battery fires are a significant and growing
+concern for aviation firefighting.
+
+:::warning Safety Critical
+If a cargo fire is suspected to involve lithium batteries, expect toxic smoke, possible
+reignition after apparent extinguishment, and the need for sustained cooling. Do not assume
+a cargo hold fire-suppression system (such as a halon-based system) has fully resolved a
+lithium battery fire — these systems suppress flame but may not stop thermal runaway in the
+battery itself.
+:::
+
+## Obtaining cargo information during an incident
+
+- **NOTOC (Notification to Captain)**: lists dangerous goods loaded, including UN numbers,
+  hazard class, quantity, and ULD/compartment location
+- **Air Waybill / cargo manifest**: broader cargo documentation that may also reference
+  dangerous goods
+- **Ground handling / cargo operations staff**: can often retrieve manifest information
+  quickly if flight crew are unavailable
+
+Incident commanders should request this information early, as it directly affects PPE
+requirements, stand-off distances, and agent selection.
+
+## Exam Tips
+
+:::tip Exam Tip
+- ICAO defines **9 hazard classes** for dangerous goods — know that lithium batteries fall
+  under **Class 9**.
+- The **NOTOC** (Notification to Captain) is the key document listing dangerous goods on
+  board — request it early in an incident.
+- A package may carry **multiple hazard labels** if it has subsidiary hazards — don't assume
+  only one label = only one hazard.
+- Common MCQ trap: assuming halon-based cargo fire suppression "extinguishes" a lithium
+  battery fire — it suppresses visible flame but may not stop thermal runaway.
+- Cargo dangerous goods incidents may require different stand-off distances and PPE than a
+  standard fuel fire — hazard class drives the response plan.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="Hazardous Materials Key Values"
+  rows={[
+    { label: "ICAO hazard classes", value: "9", note: "Classes 1-9, Doc 9284" },
+    { label: "Lithium battery class", value: "Class 9", note: "Miscellaneous dangerous goods" },
+    { label: "Key incident document", value: "NOTOC", note: "Notification to Captain" },
+    { label: "Radioactive material class", value: "Class 7", note: "Trefoil pictogram" },
+    { label: "Flammable liquids class", value: "Class 3", note: "Flame pictogram" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="hazardous-materials"
+  questions={[
+    {
+      id: "1",
+      question_text: "Under the ICAO Technical Instructions, how many hazard classes are defined for dangerous goods?",
+      options: [
+        "A. 5",
+        "B. 7",
+        "C. 9",
+        "D. 12"
+      ],
+      correct_index: 2,
+      explanation: "ICAO Doc 9284 defines nine hazard classes (1-9), several with subdivisions, covering everything from explosives to miscellaneous dangerous goods like lithium batteries.",
+      icao_reference: "ICAO Doc 9284 (Technical Instructions for the Safe Transport of Dangerous Goods by Air)",
+      difficulty: "medium"
+    },
+    {
+      id: "2",
+      question_text: "Which hazard class covers lithium batteries?",
+      options: [
+        "A. Class 1",
+        "B. Class 5",
+        "C. Class 7",
+        "D. Class 9"
+      ],
+      correct_index: 3,
+      explanation: "Lithium batteries fall under Class 9 (Miscellaneous dangerous goods) and are carried both as cargo shipments and within passenger devices.",
+      icao_reference: "ICAO Doc 9284, Class 9",
+      difficulty: "easy"
+    },
+    {
+      id: "3",
+      question_text: "What document should an incident commander request early to determine dangerous goods on board an aircraft?",
+      options: [
+        "A. The passenger seating chart",
+        "B. The NOTOC (Notification to Captain)",
+        "C. The aircraft's maintenance log",
+        "D. The flight plan filed with ATC"
+      ],
+      correct_index: 1,
+      explanation: "The NOTOC lists dangerous goods loaded on the aircraft, including UN numbers, hazard class, quantity, and stowage location, and is critical for adjusting the response.",
+      icao_reference: "ICAO Doc 9284 (Technical Instructions for the Safe Transport of Dangerous Goods by Air)",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "Why can a halon-based cargo fire suppression system be insufficient for a lithium battery fire?",
+      options: [
+        "A. Halon systems are illegal on all aircraft",
+        "B. Halon may suppress visible flame but not stop thermal runaway within the battery",
+        "C. Halon systems only operate in the cockpit",
+        "D. Halon increases the battery's temperature"
+      ],
+      correct_index: 1,
+      explanation: "Cargo hold halon systems suppress open flame but do not necessarily halt the internal thermal runaway reaction in a lithium battery, so reignition remains possible.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "hard"
+    },
+    {
+      id: "5",
+      question_text: "What does it mean if a dangerous goods package displays multiple hazard labels?",
+      options: [
+        "A. The package is mislabelled and should be ignored",
+        "B. The package has subsidiary hazards in addition to its primary hazard class",
+        "C. Multiple labels indicate the package is empty",
+        "D. Multiple labels are purely decorative and carry no meaning"
+      ],
+      correct_index: 1,
+      explanation: "A package may display more than one hazard class label when it has subsidiary hazards in addition to its primary classification, all of which are relevant to response planning.",
+      icao_reference: "ICAO Doc 9284 (Technical Instructions for the Safe Transport of Dangerous Goods by Air)",
+      difficulty: "medium"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Electrical Systems](/docs/aircraft-systems/electrical-systems)
+- [Fuel Systems](/docs/aircraft-systems/fuel-systems)
+- [PPE and BA Sets](/docs/operations/ppe-and-ba-sets)
+- [Emergency Procedures](/docs/operations/emergency-procedures)
+- [Communication](/docs/operations/communication)

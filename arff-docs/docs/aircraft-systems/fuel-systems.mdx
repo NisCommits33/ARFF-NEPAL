@@ -1,0 +1,192 @@
+---
+id: fuel-systems
+title: Aircraft Fuel Systems
+sidebar_label: Fuel Systems
+description: Aircraft fuel tank locations, fuel types, and the hazards fuel systems present during ARFF response.
+tags: [fuel, jet-a1, hazards]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/jetfuel,aircraft?lock=3
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# Aircraft fuel systems
+
+## Overview
+
+Understanding where fuel is stored, how it is transferred, and which fuel types are in use is
+fundamental to assessing risk during an aircraft incident. Most large fuel quantities are
+stored within the wing structure itself, meaning a wing-area incident carries a substantially
+higher fuel-fire risk than a tail-strike or nose-gear collapse. ARFF crews must be able to
+identify likely fuel concentrations quickly to prioritise cooling and containment.
+
+## Key Concepts
+
+### Fuel storage locations
+
+- **Wing tanks** — the primary fuel storage on most transport aircraft, often comprising
+  multiple integral tanks (the wing structure itself forms the tank walls) plus dedicated
+  tank sections
+- **Centre tank** — located in the fuselage between the wing roots on many aircraft;
+  significant fuel quantity directly beneath the passenger cabin floor
+- **Tail/horizontal stabiliser tanks** — used on some long-range wide-body aircraft for
+  centre-of-gravity trim fuel management
+
+### Fuel types
+
+| Fuel type | Description | Flash point |
+|-----------|--------------|-------------|
+| Jet A-1 | Kerosene-based, the standard turbine fuel worldwide | Approx. 38°C (100°F) |
+| Jet A | Similar to Jet A-1, primarily used in North America, slightly higher freeze point | Approx. 38°C (100°F) |
+| AvGas (100LL) | Aviation gasoline used in piston-engine general aviation aircraft | Approx. -40°C (highly volatile) |
+
+:::info ICAO Reference
+ICAO Annex 14, Volume I, Chapter 9 references the need for RFF personnel to understand aircraft
+fuel system layouts for fleet types operating at the aerodrome as part of pre-incident
+planning.
+:::
+
+## Fuel system hazards during an incident
+
+- **Fuel dumping**: Some aircraft can jettison fuel in flight to reduce landing weight; ground
+  crews should be aware this may have occurred, affecting expected fuel load on arrival.
+- **Crossfeed systems**: Allow fuel to be transferred between tanks/engines; in a crash, these
+  systems may not isolate cleanly, allowing fuel from multiple tanks to feed a single leak
+  point.
+- **Vapour ignition**: Jet A-1's relatively high flash point (around 38°C) means it is less
+  prone to vapour ignition at ambient temperatures than AvGas, but atomised fuel (from a
+  ruptured pressurised line) can ignite far more readily than a pooled spill.
+
+:::warning Safety Critical
+AvGas has a flash point far below ambient temperature, meaning vapours are present and
+ignitable even in cool conditions. Incidents involving piston aircraft carry a
+disproportionately high vapour ignition risk compared to turbine aircraft.
+:::
+
+## Fuel quantity and weight considerations
+
+Fuel load varies enormously depending on flight stage:
+
+- An aircraft on a short final approach after a long-haul flight may have minimal fuel
+  remaining
+- An aircraft that has just departed or aborted takeoff may be carrying near-maximum fuel load
+
+This affects both fire risk (more fuel = larger potential pool fire) and aircraft weight
+(affects gear collapse likelihood and structural behaviour on impact).
+
+## Exam Tips
+
+:::tip Exam Tip
+- Most aircraft fuel is stored in the **wings**, with some aircraft also using a **centre
+  tank** beneath the cabin floor and tail tanks for trim.
+- Jet A-1 flash point is approximately **38°C** — much higher than AvGas, which is highly
+  volatile even at low ambient temperatures.
+- Crossfeed systems can mean fuel from multiple tanks feeds a single leak — don't assume
+  isolating one tank stops the leak.
+- Common MCQ trap: confusing Jet A-1 (kerosene, higher flash point) with AvGas (gasoline-based,
+  very low flash point, used in piston aircraft).
+- Fuel load varies by flight phase — an aborted takeoff carries far more fuel risk than a
+  long-haul arrival on minimum fuel.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="Fuel Systems Key Values"
+  rows={[
+    { label: "Primary fuel storage", value: "Wing tanks", note: "Integral structure" },
+    { label: "Secondary storage", value: "Centre tank, tail tank", note: "Centre tank beneath cabin floor" },
+    { label: "Jet A-1 flash point", value: "~38°C (100°F)", note: "Kerosene-based" },
+    { label: "AvGas flash point", value: "~-40°C", note: "Highly volatile, piston aircraft" },
+    { label: "Highest fuel-fire risk area", value: "Wing root / centre tank zone", note: "Largest fuel concentration" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="fuel-systems"
+  questions={[
+    {
+      id: "1",
+      question_text: "Where is the majority of fuel typically stored on a large transport aircraft?",
+      options: [
+        "A. In the cargo hold only",
+        "B. In the wing tanks",
+        "C. In the nose landing gear bay",
+        "D. In the tail cone exclusively"
+      ],
+      correct_index: 1,
+      explanation: "Wing tanks, often integral to the wing structure, hold the majority of fuel on most transport aircraft, with some aircraft also using centre and tail tanks.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "Approximately what is the flash point of Jet A-1 fuel?",
+      options: [
+        "A. -40°C",
+        "B. 0°C",
+        "C. 38°C",
+        "D. 100°C"
+      ],
+      correct_index: 2,
+      explanation: "Jet A-1 has a flash point of approximately 38°C (100°F), significantly higher than AvGas, making pooled Jet A-1 less prone to vapour ignition at typical ambient temperatures.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    },
+    {
+      id: "3",
+      question_text: "Why is AvGas considered a higher vapour ignition risk than Jet A-1 in cool conditions?",
+      options: [
+        "A. AvGas has a much lower flash point and produces ignitable vapours even at low ambient temperatures",
+        "B. AvGas is non-flammable below 0°C",
+        "C. AvGas is only used in jet engines",
+        "D. AvGas evaporates more slowly than Jet A-1"
+      ],
+      correct_index: 0,
+      explanation: "AvGas has a flash point far below typical ambient temperatures, meaning ignitable vapours are present even in cool weather, unlike Jet A-1 which requires higher temperatures to produce significant vapour.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "Why is fuel crossfeed system knowledge important during a fuel leak incident?",
+      options: [
+        "A. Crossfeed systems automatically extinguish fires",
+        "B. Fuel from multiple tanks may feed a single leak point even if one tank appears isolated",
+        "C. Crossfeed systems only operate during flight, never on the ground",
+        "D. Crossfeed has no impact on firefighting operations"
+      ],
+      correct_index: 1,
+      explanation: "Crossfeed systems can allow fuel from multiple tanks to reach a single leak point, so isolating or addressing only one tank may not stop the overall fuel release.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "hard"
+    },
+    {
+      id: "5",
+      question_text: "Why does flight phase matter when estimating fuel-related risk during an incident?",
+      options: [
+        "A. It does not matter; all aircraft carry the same fuel load at all times",
+        "B. An aircraft on a long-haul arrival with minimal fuel poses less fuel-fire risk than one with a near-maximum load after an aborted takeoff",
+        "C. Fuel load only matters for cargo aircraft",
+        "D. Flight phase only affects passenger count"
+      ],
+      correct_index: 1,
+      explanation: "Fuel load varies significantly with flight phase. An aborted takeoff with near-maximum fuel presents a much larger potential pool fire than an arrival on minimum reserve fuel.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Fire Behaviour](/docs/arff/fire-behaviour)
+- [Hazardous Materials](/docs/aircraft-systems/hazardous-materials)
+- [Aircraft Categories](/docs/aircraft-systems/aircraft-categories)
+- [Hydraulic Systems](/docs/aircraft-systems/hydraulic-systems)
+- [Emergency Procedures](/docs/operations/emergency-procedures)

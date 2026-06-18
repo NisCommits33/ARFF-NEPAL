@@ -1,0 +1,184 @@
+---
+id: airport-codes-nepal
+title: Airport Codes in Nepal
+sidebar_label: Airport Codes Nepal
+description: ICAO and IATA airport code systems and key Nepalese aerodrome codes relevant to ARFF professionals.
+tags: [airport-codes, icao-codes, iata-codes]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/nepal,airport?lock=13
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# Airport codes in Nepal
+
+## Overview
+
+Airport identification codes are used throughout aviation documentation, flight planning,
+and operational communication. ARFF professionals encounter both **ICAO four-letter codes**
+(used in flight plans, NOTAMs, and AIP entries) and **IATA three-letter codes** (used for
+ticketing, baggage tags, and passenger-facing information). Recognising these codes for key
+Nepalese aerodromes supports situational awareness during operations and exam preparation.
+
+## Key Concepts
+
+### ICAO vs. IATA codes
+
+- **ICAO codes** — four letters, used in official aeronautical documentation (flight plans,
+  NOTAMs, charts). For Nepal, aerodrome codes generally begin with **VN**, reflecting Nepal's
+  allocation within the ICAO regional code system
+- **IATA codes** — three letters, primarily used for commercial/passenger purposes
+  (ticketing, baggage)
+
+Both code systems may appear in different operational contexts, and RFF personnel should be
+able to recognise codes relevant to their own aerodrome and frequently-referenced others.
+
+:::info ICAO Reference
+ICAO Doc 7910 (Location Indicators) lists the four-letter ICAO location indicators assigned
+to aerodromes worldwide, including those in Nepal beginning with the prefix VN.
+:::
+
+## Key Nepalese aerodrome codes
+
+| Aerodrome | ICAO code | IATA code |
+|-----------|-----------|-----------|
+| Tribhuvan International Airport (Kathmandu) | VNKT | KTM |
+| Pokhara Regional International Airport | VNPK | PKR |
+| Lukla (Tenzing-Hillary Airport) | VNLK | LUA |
+| Bharatpur Airport | VNBP | BHR |
+| Nepalgunj Airport | VNNG | KEP |
+
+These are illustrative examples; candidates should verify current codes against AIP Nepal
+for any aerodrome relevant to their role.
+
+:::warning Safety Critical
+During an emergency, correctly identifying and communicating the **ICAO code** of the
+aerodrome (used in official radio communications, NOTAMs, and inter-agency coordination) is
+important to avoid confusion with similarly-named or similarly-coded locations, especially
+when coordinating with external/mutual aid agencies that may not be familiar with informal
+aerodrome names.
+:::
+
+## Why this matters for ARFF
+
+- Inter-agency communications, mutual aid requests, and official documentation typically use
+  ICAO codes
+- Confusing codes between aerodromes (especially during high-stress incident communications)
+  can lead to resources being directed incorrectly
+- Familiarity with codes for nearby aerodromes supports mutual aid planning and diversion
+  awareness
+
+## Exam Tips
+
+:::tip Exam Tip
+- **ICAO codes** are four letters (Nepal aerodromes generally start with **VN**); **IATA
+  codes** are three letters used for ticketing/baggage.
+- Know **VNKT (Kathmandu/Tribhuvan International)** as Nepal's primary international
+  gateway code.
+- Official radio communications, NOTAMs, and inter-agency coordination typically use **ICAO
+  codes**, not IATA codes.
+- Always verify current codes against **AIP Nepal** — codes can be reassigned in rare cases.
+- Common MCQ trap: confusing ICAO and IATA codes (e.g. "KTM" vs "VNKT") in a question about
+  official documentation/radio communication contexts.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="Airport Codes Key Values"
+  rows={[
+    { label: "ICAO code format", value: "4 letters", note: "Nepal aerodromes typically start VN" },
+    { label: "IATA code format", value: "3 letters", note: "Used for ticketing/baggage" },
+    { label: "Kathmandu ICAO code", value: "VNKT", note: "Tribhuvan International Airport" },
+    { label: "Kathmandu IATA code", value: "KTM", note: "Passenger-facing code" },
+    { label: "ICAO code reference document", value: "ICAO Doc 7910", note: "Location Indicators" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="airport-codes-nepal"
+  questions={[
+    {
+      id: "1",
+      question_text: "What is the ICAO four-letter code for Tribhuvan International Airport, Kathmandu?",
+      options: [
+        "A. KTM",
+        "B. VNKT",
+        "C. NPKT",
+        "D. TIAK"
+      ],
+      correct_index: 1,
+      explanation: "VNKT is the ICAO location indicator for Tribhuvan International Airport, with the VN prefix indicating a Nepalese aerodrome.",
+      caan_reference: "AIP Nepal",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "What is the primary use of IATA three-letter airport codes?",
+      options: [
+        "A. Official ATC radio communications and NOTAMs",
+        "B. Ticketing, baggage tags, and passenger-facing information",
+        "C. RFF category determination",
+        "D. Aircraft registration numbers"
+      ],
+      correct_index: 1,
+      explanation: "IATA codes are primarily used for commercial/passenger purposes such as ticketing and baggage handling, distinct from the ICAO codes used in official aeronautical documentation.",
+      difficulty: "easy"
+    },
+    {
+      id: "3",
+      question_text: "Which code system is typically used in official radio communications and inter-agency coordination during an emergency?",
+      options: [
+        "A. IATA three-letter codes",
+        "B. ICAO four-letter codes",
+        "C. Airline-specific internal codes only",
+        "D. Postal codes"
+      ],
+      correct_index: 1,
+      explanation: "ICAO codes are the standard for official aeronautical documentation, NOTAMs, and radio communications, important for accurate inter-agency coordination during emergencies.",
+      icao_reference: "ICAO Doc 7910 (Location Indicators)",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "What prefix do most Nepalese ICAO aerodrome codes begin with?",
+      options: [
+        "A. NP",
+        "B. VN",
+        "C. KT",
+        "D. AN"
+      ],
+      correct_index: 1,
+      explanation: "Nepalese aerodrome ICAO codes generally begin with the prefix VN, reflecting Nepal's allocation in the ICAO regional location indicator system.",
+      icao_reference: "ICAO Doc 7910 (Location Indicators)",
+      difficulty: "medium"
+    },
+    {
+      id: "5",
+      question_text: "Why is correct identification of an aerodrome's ICAO code important during mutual aid coordination?",
+      options: [
+        "A. It has no practical importance",
+        "B. It avoids confusion between similarly-named locations, ensuring resources are directed correctly",
+        "C. ICAO codes are only used for billing purposes",
+        "D. Mutual aid agencies never need to identify the aerodrome"
+      ],
+      correct_index: 1,
+      explanation: "Using the correct, standardised ICAO code helps prevent miscommunication about which aerodrome requires assistance, especially when coordinating with agencies unfamiliar with informal local names.",
+      icao_reference: "ICAO Doc 7910 (Location Indicators)",
+      difficulty: "hard"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Nepal Aviation History](/docs/general-knowledge/nepal-aviation-history)
+- [CAAN Structure](/docs/general-knowledge/caan-structure)
+- [CAAN Regulations](/docs/regulations/caan-regulations)
+- [Communication](/docs/operations/communication)
+- [Glossary](/docs/glossary)

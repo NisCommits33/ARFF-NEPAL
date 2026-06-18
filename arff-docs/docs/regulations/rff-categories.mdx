@@ -1,0 +1,191 @@
+---
+id: rff-categories
+title: RFF Categories
+sidebar_label: RFF Categories
+description: How ICAO RFF categories 1-10 are determined from aircraft length and fuselage width, and what each category requires.
+tags: [rff-category, table-9-1, table-9-2]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/firetruck,airport?lock=26
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# RFF categories
+
+## Overview
+
+ICAO Annex 14 defines **10 Rescue and Firefighting Service (RFF) categories**, numbered 1
+through 10, each specifying minimum quantities of extinguishing agents and the number of
+RFF vehicles required. The category for a given aerodrome is determined by the dimensions
+(overall length and fuselage width) of the **critical aircraft** in regular use, as
+introduced in Aircraft Categories. This page focuses on the category table itself and its
+practical implications for staffing and equipment.
+
+## Key Concepts
+
+### Category determination (Table 9-1)
+
+Table 9-1 cross-references:
+
+1. **Overall length** of the critical aircraft (rows, increasing bands)
+2. **Maximum fuselage width** of the critical aircraft (columns)
+
+The intersection gives the RFF category. If an aircraft's length and width values fall into
+different rows when checked independently against the table, the **higher of the two
+resulting categories** is normally applied.
+
+:::info ICAO Reference
+ICAO Annex 14, Volume I, Chapter 9, Table 9-1 sets out the RFF category determination based
+on aircraft overall length and fuselage width.
+:::
+
+## Agent requirements by category (Table 9-2)
+
+Table 9-2 specifies, for each category 1-10:
+
+- The minimum quantities of **principal agent** (typically foam, expressed in litres)
+- The minimum quantities of **complementary agent** (e.g. dry chemical powder or clean
+  agent, expressed in kg)
+- The minimum **discharge rate** for the principal agent (litres per minute)
+
+As category number increases, required agent quantities and discharge rates increase
+substantially, reflecting the larger fire risk area of bigger aircraft.
+
+:::warning Safety Critical
+The Table 9-2 quantities are **minimums** for the declared category. If the critical
+aircraft regularly operating at an aerodrome changes (e.g. a new larger aircraft type begins
+scheduled service), the aerodrome's RFF category — and therefore its agent and vehicle
+requirements — must be reassessed.
+:::
+
+## Practical implications of category
+
+A higher RFF category typically means:
+
+- More RFF vehicles required to meet response time and agent delivery requirements
+- Larger/multiple vehicles carrying greater agent quantities
+- Potentially more personnel to crew the required vehicles
+
+The category is therefore the central planning figure linking aircraft operations to RFF
+resourcing — staffing, vehicle fleet composition, and training are all derived from it.
+
+## Reduced category provisions
+
+ICAO allows for certain reduced-category provisions in specific circumstances (e.g. limited
+movements by the critical aircraft type), but such reductions require careful justification
+and are subject to regulator approval — they are not a default assumption.
+
+## Exam Tips
+
+:::tip Exam Tip
+- RFF categories run from **1 (lowest) to 10 (highest)**.
+- Category is determined from **Table 9-1** (length + fuselage width of critical aircraft).
+- Agent quantities and discharge rates come from **Table 9-2** and increase with category.
+- If a new, larger critical aircraft type begins operating, the aerodrome's **category must be
+  reassessed** — it does not stay fixed forever.
+- Common MCQ trap: confusing "Aerodrome Reference Code" (A-F, runway/taxiway design) with
+  "RFF category" (1-10, agent/vehicle requirements) — they are determined by different
+  criteria.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="RFF Categories Key Values"
+  rows={[
+    { label: "Category range", value: "1-10", note: "1 = lowest, 10 = highest" },
+    { label: "Determination table", value: "Table 9-1", note: "Length + fuselage width" },
+    { label: "Agent requirements table", value: "Table 9-2", note: "Principal + complementary agent" },
+    { label: "Principal agent measured in", value: "Litres", note: "Typically foam" },
+    { label: "Complementary agent measured in", value: "Kilograms", note: "e.g. dry chemical powder" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="rff-categories"
+  questions={[
+    {
+      id: "1",
+      question_text: "How many RFF categories does ICAO Annex 14 define?",
+      options: [
+        "A. 5",
+        "B. 8",
+        "C. 10",
+        "D. 14"
+      ],
+      correct_index: 2,
+      explanation: "ICAO Annex 14 defines 10 RFF categories (1-10), each with specific minimum agent and vehicle requirements.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-1",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "What two aircraft dimensions are used in Table 9-1 to determine RFF category?",
+      options: [
+        "A. Wingspan and height",
+        "B. Overall length and maximum fuselage width",
+        "C. Maximum takeoff weight and passenger capacity",
+        "D. Engine thrust and fuel capacity"
+      ],
+      correct_index: 1,
+      explanation: "Table 9-1 uses the critical aircraft's overall length and maximum fuselage width to determine RFF category.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-1",
+      difficulty: "easy"
+    },
+    {
+      id: "3",
+      question_text: "What does Table 9-2 specify for each RFF category?",
+      options: [
+        "A. Pilot licensing requirements",
+        "B. Minimum principal and complementary agent quantities and discharge rates",
+        "C. Passenger seating configurations",
+        "D. Runway lighting colours"
+      ],
+      correct_index: 1,
+      explanation: "Table 9-2 sets out minimum quantities of principal agent (e.g. foam) and complementary agent (e.g. dry powder), plus minimum discharge rates, for each category.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-2",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "If an aircraft's length and fuselage width independently correspond to different RFF categories in Table 9-1, which category applies?",
+      options: [
+        "A. The lower of the two categories",
+        "B. The higher of the two categories",
+        "C. An average of the two categories",
+        "D. Category 1 by default"
+      ],
+      correct_index: 1,
+      explanation: "When length and fuselage width yield different category results, the higher of the two resulting categories is normally applied to ensure adequate provision.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-1",
+      difficulty: "hard"
+    },
+    {
+      id: "5",
+      question_text: "What should happen if a new, larger critical aircraft type begins regular scheduled service at an aerodrome?",
+      options: [
+        "A. Nothing - the original RFF category remains valid indefinitely",
+        "B. The aerodrome's RFF category should be reassessed against Table 9-1",
+        "C. Only the aircraft operator's procedures need updating",
+        "D. The change only affects baggage handling, not RFF"
+      ],
+      correct_index: 1,
+      explanation: "RFF category is based on the critical aircraft in regular use; a change in that aircraft type requires reassessment of category and the resulting agent/vehicle requirements.",
+      icao_reference: "Annex 14, Chapter 9, Table 9-1",
+      difficulty: "medium"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [ICAO Annex 14](/docs/regulations/icao-annex-14)
+- [Aircraft Categories](/docs/aircraft-systems/aircraft-categories)
+- [Response Times](/docs/regulations/response-times)
+- [RFFS Staffing](/docs/regulations/rffs-staffing)
+- [RFFS Vehicles](/docs/arff/rffs-vehicles)

@@ -1,0 +1,194 @@
+---
+id: attack-strategies
+title: Attack Strategies
+sidebar_label: Attack Strategies
+description: Tactical approaches for fuel fire suppression, including direct attack, indirect attack, and coordinated multi-vehicle operations.
+tags: [tactics, strategy, attack]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/firehose,firefighter?lock=7
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# Attack strategies
+
+## Overview
+
+Effective ARFF attack strategy translates available agent, vehicle positioning, and crew
+coordination into rapid fire control and a protected evacuation path. The strategy chosen
+depends on wind direction, fuel spill size and shape, aircraft orientation, and the location
+of occupants. CAAN Level 5 candidates must understand both the principles of approach and the
+sequencing of agent application.
+
+## Key Concepts
+
+### Approach principles
+
+- **Upwind and up-slope**: Always approach from upwind to avoid smoke and heat exposure, and
+  from up-slope where terrain allows, since burning fuel flows downhill.
+- **Sweep, don't spray into**: Foam should be applied in a sweeping motion that allows it to
+  flow and spread across the fuel surface, rather than being plunged directly into burning
+  fuel, which can cause splashing and disrupt the foam blanket.
+- **Protect the egress path first**: When occupants are still evacuating, the primary
+  objective is to suppress fire along escape routes (over-wing exits, slides) even before
+  total fire knockdown.
+
+:::info ICAO Reference
+ICAO Annex 14, Volume I, Chapter 9, Section 9.1.12 establishes that the principal RFF objective
+is to create and maintain a survivable evacuation environment.
+:::
+
+## Direct vs indirect attack
+
+- **Direct attack**: Foam stream applied directly onto the burning fuel surface for rapid
+  knockdown. Most common method for open pool fires given adequate agent supply.
+- **Indirect attack**: Agent applied to create a foam dam or to cool surrounding
+  structures/exposures without directly attacking the main body of fire — used when direct
+  attack would push burning fuel toward occupants or expose crews unnecessarily.
+
+### Coordinated multi-vehicle operations
+
+For larger incidents, multiple major foam tenders coordinate:
+
+1. **First-arriving vehicle** positions upwind, begins knockdown of fire threatening the
+   fuselage and evacuation routes
+2. **Second vehicle** positions to cover the opposite side or flank, preventing fire spread
+   around the aircraft
+3. **Subsequent vehicles** reinforce the foam blanket, address flare-ups, and support
+   complementary agent application to engines/APU
+
+Effective coordination prevents foam streams from disrupting each other's blankets and ensures
+continuous coverage during vehicle repositioning or agent replenishment.
+
+:::warning Safety Critical
+Discontinuing foam application — even briefly — over an unextinguished fuel spill can allow
+vapour release and re-ignition. Crews must coordinate handoffs between vehicles/handlines to
+maintain continuous coverage.
+:::
+
+## Maintaining the foam blanket
+
+A foam blanket's effectiveness degrades over time due to:
+
+- **Drainage** — foam liquid draining from the bubble structure
+- **Evaporation** — water content evaporating, especially in hot conditions
+- **Mechanical disruption** — wind, vehicle movement, or thermal updrafts breaking the blanket
+
+Crews must monitor the blanket and reapply foam to any areas showing breakdown, particularly
+around hot wreckage and engine nacelles where re-ignition risk is highest.
+
+## Exam Tips
+
+:::tip Exam Tip
+- The number one RFF priority is creating/protecting a **survivable evacuation path**, not
+  total fire extinguishment.
+- Approach **upwind and up-slope** — a frequently tested principle.
+- "Sweep" application technique preserves the foam blanket better than plunging streams
+  directly into fuel.
+- Direct attack = fast knockdown on open fires; indirect attack = used to avoid pushing fire
+  toward people or exposures.
+- Continuous foam coverage matters — gaps allow vapour release and re-ignition, especially
+  near hot engine components.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="Attack Strategy Key Values"
+  rows={[
+    { label: "Primary RFF objective", value: "Survivable evacuation path", note: "Before total extinguishment" },
+    { label: "Approach direction", value: "Upwind and up-slope", note: "Avoids heat/smoke, fuel flow" },
+    { label: "Application technique", value: "Sweeping motion", note: "Preserves foam blanket" },
+    { label: "Direct attack use case", value: "Open pool fires", note: "Fast knockdown" },
+    { label: "Indirect attack use case", value: "Avoid pushing fire toward occupants", note: "Foam dam / cooling" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="attack-strategies"
+  questions={[
+    {
+      id: "1",
+      question_text: "What is the primary objective of initial RFF intervention during an aircraft fire with occupants still evacuating?",
+      options: [
+        "A. Total extinguishment of all fire before any rescue begins",
+        "B. Creating and maintaining a survivable evacuation path",
+        "C. Preserving the aircraft's resale value",
+        "D. Containing fire to a single engine only"
+      ],
+      correct_index: 1,
+      explanation: "ICAO Annex 14 emphasises that the principal RFF objective is to keep evacuation routes survivable, even before the fire is fully extinguished.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.1.12",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "From which direction should RFF vehicles generally approach a fuel fire?",
+      options: [
+        "A. Downwind and down-slope",
+        "B. Upwind and up-slope",
+        "C. Directly from the leeward side regardless of terrain",
+        "D. From whichever direction has the shortest distance"
+      ],
+      correct_index: 1,
+      explanation: "Approaching upwind avoids smoke and radiant heat exposure, while up-slope positioning avoids burning fuel flowing toward the vehicle and crew.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.1.12",
+      difficulty: "easy"
+    },
+    {
+      id: "3",
+      question_text: "Why is a sweeping foam application technique preferred over plunging a stream directly into burning fuel?",
+      options: [
+        "A. It uses less foam concentrate",
+        "B. It prevents splashing and preserves the integrity of the foam blanket",
+        "C. It is required only for Class A fires",
+        "D. It increases the fire's intensity for better visibility"
+      ],
+      correct_index: 1,
+      explanation: "Plunging a stream directly into fuel can cause splashing and disrupt the foam blanket as it forms, reducing vapour-sealing effectiveness. Sweeping allows the foam to spread and settle.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.2.3",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "In a coordinated multi-vehicle attack, what is the typical role of the second-arriving major foam tender?",
+      options: [
+        "A. To immediately leave and refuel",
+        "B. To cover an opposing flank and prevent fire spread around the aircraft",
+        "C. To transport passengers away from the scene",
+        "D. To act solely as a communications relay"
+      ],
+      correct_index: 1,
+      explanation: "While the first vehicle addresses the immediate threat to occupants, the second vehicle typically covers another flank to prevent the fire from encircling the aircraft.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.1.12",
+      difficulty: "medium"
+    },
+    {
+      id: "5",
+      question_text: "Why is continuous foam blanket coverage important even after initial fire knockdown?",
+      options: [
+        "A. To improve the appearance of the scene for photographs",
+        "B. To prevent vapour release and re-ignition from hot wreckage or engines",
+        "C. Because foam blankets are required by noise regulations",
+        "D. To cool the RFF vehicles themselves"
+      ],
+      correct_index: 1,
+      explanation: "Foam blankets degrade due to drainage, evaporation, and mechanical disruption. Gaps in coverage, especially near hot surfaces, allow fuel vapour to escape and potentially re-ignite.",
+      icao_reference: "Annex 14, Chapter 9, Section 9.2.3",
+      difficulty: "medium"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Fire Behaviour](/docs/arff/fire-behaviour)
+- [Extinguishing Agents](/docs/arff/extinguishing-agents)
+- [Foam Operations](/docs/arff/foam-operations)
+- [Incident Command](/docs/operations/incident-command)
+- [RFFS Vehicles](/docs/arff/rffs-vehicles)

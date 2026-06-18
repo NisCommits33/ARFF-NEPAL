@@ -1,0 +1,200 @@
+---
+id: ppe-and-ba-sets
+title: PPE and Breathing Apparatus
+sidebar_label: PPE and BA Sets
+description: Structural and proximity firefighting PPE, self-contained breathing apparatus (SCBA) operation, and BA management procedures.
+tags: [ppe, scba, breathing-apparatus]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/firefighter,gear?lock=21
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# PPE and breathing apparatus
+
+## Overview
+
+Personal Protective Equipment (PPE) and Self-Contained Breathing Apparatus (SCBA) are
+essential for ARFF personnel operating in environments with heat, smoke, toxic gases, and
+oxygen-deficient atmospheres. Understanding PPE types, their limitations, and disciplined BA
+management procedures (including emergency procedures for low-air situations) is fundamental
+to firefighter safety.
+
+## Key Concepts
+
+### Types of firefighting PPE
+
+- **Proximity suits** — designed for close-approach firefighting (e.g. approaching a burning
+  aircraft to make rescue), offering high reflectivity and radiant heat protection but
+  limited conductive/contact heat protection compared to structural gear
+- **Structural firefighting PPE** — turnout gear (jacket, trousers, helmet, gloves, boots)
+  designed for structural fires, providing good thermal protection for direct flame contact
+  but less radiant heat reflectivity than proximity suits
+- **Flash hoods** — protect the head/neck areas not covered by helmet and SCBA mask
+
+Different aerodrome RFF tasks may call for different PPE — aircraft rescue/firefighting
+often favours proximity-style protection due to the radiant heat of large fuel fires.
+
+:::info ICAO Reference
+ICAO Annex 14, Volume I, Chapter 9 (personnel and equipment) requires RFF personnel to be
+equipped with PPE appropriate to the hazards expected in aircraft firefighting and rescue
+operations.
+:::
+
+## Self-Contained Breathing Apparatus (SCBA)
+
+SCBA provides a self-contained supply of breathable air, essential for operating in smoke,
+toxic atmospheres, or oxygen-deficient environments (e.g. inside an aircraft cabin filled
+with smoke). Key components:
+
+- **Cylinder** — compressed air supply, with a finite duration depending on cylinder size,
+  pressure, and the wearer's breathing rate/exertion level
+- **Regulator/demand valve** — delivers air to the face mask on demand
+- **Face mask** — seals to the face, providing a positive-pressure environment that helps
+  prevent contaminant ingress even with a minor seal imperfection
+- **Pressure gauge/warning whistle** — alerts the wearer (and ideally a partner/control)
+  when air supply is running low
+
+:::warning Safety Critical
+SCBA cylinder duration is **finite and variable** — heavy exertion, stress, and cold
+temperatures all increase air consumption and reduce actual working duration below the
+"rated" cylinder time. Crews must monitor air consumption actively and exit to fresh air
+**before** reaching critical low-air warnings, not after.
+:::
+
+## BA management procedures
+
+Disciplined BA management includes:
+
+- **Pre-entry checks** — verifying cylinder pressure, mask seal, and equipment function
+  before entry into a hazardous atmosphere
+- **Entry control / BA board** — tracking which personnel are wearing BA, their entry time,
+  and expected/maximum duration, managed by a BA entry control officer
+- **Buddy system** — BA wearers operate in pairs or teams, maintaining contact and able to
+  assist each other
+- **Emergency procedures** — if a BA wearer becomes lost, trapped, or runs low on air,
+  established emergency signals and procedures (including emergency air supply / buddy
+  breathing where trained and equipped) are used
+
+## Decontamination
+
+After operations involving hazardous materials, fuel, or firefighting foam, PPE and SCBA
+should be decontaminated per local procedures before reuse, to avoid cross-contamination and
+degradation of equipment.
+
+## Exam Tips
+
+:::tip Exam Tip
+- **Proximity suits** favour radiant heat reflectivity (close-approach aircraft fires);
+  **structural gear** favours direct flame/contact heat protection.
+- SCBA provides **positive pressure** at the face mask, helping prevent contaminant ingress
+  even with minor seal imperfections.
+- SCBA duration is **affected by exertion, stress, and cold** — actual working time is often
+  less than the rated cylinder duration.
+- **BA entry control board** tracks who is wearing BA, entry time, and maximum duration —
+  essential for accountability.
+- Common MCQ trap: assuming a "full" SCBA cylinder guarantees a fixed working time regardless
+  of conditions — actual duration varies with exertion and environment.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="PPE and BA Sets Key Values"
+  rows={[
+    { label: "Proximity suit strength", value: "Radiant heat reflectivity", note: "Close-approach aircraft fires" },
+    { label: "Structural gear strength", value: "Direct flame/contact heat protection", note: "Structural fires" },
+    { label: "SCBA face mask pressure", value: "Positive pressure", note: "Helps prevent contaminant ingress" },
+    { label: "Factors reducing SCBA duration", value: "Exertion, stress, cold temperature", note: "Below rated cylinder time" },
+    { label: "BA accountability tool", value: "BA entry control board", note: "Tracks wearers, entry time, duration" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="ppe-and-ba-sets"
+  questions={[
+    {
+      id: "1",
+      question_text: "What is a key advantage of proximity suits for aircraft firefighting compared to structural firefighting gear?",
+      options: [
+        "A. Better protection against direct flame contact only",
+        "B. High reflectivity providing radiant heat protection for close-approach operations",
+        "C. Lighter weight with no thermal protection at all",
+        "D. They eliminate the need for SCBA"
+      ],
+      correct_index: 1,
+      explanation: "Proximity suits are designed with high reflectivity to protect against the intense radiant heat of large fuel fires when making close approaches to a burning aircraft.",
+      icao_reference: "Annex 14, Chapter 9 (personnel and equipment)",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "What does the 'positive pressure' design of an SCBA face mask help prevent?",
+      options: [
+        "A. The wearer from breathing too quickly",
+        "B. Contaminant ingress into the mask, even with a minor seal imperfection",
+        "C. The cylinder from running out of air",
+        "D. Fogging of the visor"
+      ],
+      correct_index: 1,
+      explanation: "Positive pressure inside the mask means air tends to flow outward through any minor seal gaps, helping prevent smoke or toxic gases from entering.",
+      icao_reference: "Annex 14, Chapter 9 (personnel and equipment)",
+      difficulty: "medium"
+    },
+    {
+      id: "3",
+      question_text: "Why might a firefighter's actual SCBA working duration be less than the cylinder's rated time?",
+      options: [
+        "A. Rated times always match actual duration exactly",
+        "B. Heavy exertion, stress, and cold temperatures increase air consumption",
+        "C. SCBA cylinders lose air pressure simply by being carried",
+        "D. Rated times are deliberately understated by manufacturers"
+      ],
+      correct_index: 1,
+      explanation: "Physical exertion, psychological stress, and cold conditions all increase breathing rate and air consumption, reducing actual working duration below the rated time.",
+      icao_reference: "Annex 14, Chapter 9 (personnel and equipment)",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "What is the purpose of a BA entry control board?",
+      options: [
+        "A. To record aircraft maintenance history",
+        "B. To track which personnel are wearing BA, their entry time, and maximum duration",
+        "C. To display weather information",
+        "D. To log passenger boarding times"
+      ],
+      correct_index: 1,
+      explanation: "The BA entry control board, managed by an entry control officer, provides accountability for all BA wearers, supporting safety monitoring and emergency response if needed.",
+      icao_reference: "Annex 14, Chapter 9 (personnel and equipment)",
+      difficulty: "medium"
+    },
+    {
+      id: "5",
+      question_text: "When should a BA wearer exit to fresh air relative to their low-air warning?",
+      options: [
+        "A. Only after the warning whistle has fully depleted",
+        "B. Before reaching critical low-air warnings, based on active monitoring of consumption",
+        "C. Exit timing is irrelevant as long as the buddy has air",
+        "D. Only when instructed by air traffic control"
+      ],
+      correct_index: 1,
+      explanation: "Crews must actively monitor air consumption and begin exiting to fresh air before reaching critical low-air levels, since actual duration varies with conditions and a margin is needed for safe exit.",
+      icao_reference: "Annex 14, Chapter 9 (personnel and equipment)",
+      difficulty: "hard"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Hazardous Materials](/docs/aircraft-systems/hazardous-materials)
+- [Medical First Aid](/docs/operations/medical-first-aid)
+- [Attack Strategies](/docs/arff/attack-strategies)
+- [Extinguishing Agents](/docs/arff/extinguishing-agents)
+- [Emergency Procedures](/docs/operations/emergency-procedures)

@@ -1,0 +1,199 @@
+---
+id: incident-command
+title: Incident Command
+sidebar_label: Incident Command
+description: Incident Command System roles, the role of the Incident Commander, and coordination between RFFS and other emergency services.
+tags: [incident-command, ics, coordination]
+last_reviewed: 2025-06-01
+sidebar_custom_props:
+  image: https://loremflickr.com/400/225/firefighter,team?lock=19
+---
+
+import MCQQuiz from '@site/src/components/MCQQuiz';
+import Flashcard from '@site/src/components/Flashcard';
+import QuickReference from '@site/src/components/QuickReference';
+
+# Incident command
+
+## Overview
+
+Effective management of an aircraft emergency requires a clear command structure so that
+resources are deployed efficiently, communications remain organised, and decisions are made
+by a designated authority. The **Incident Command System (ICS)** concept — establishing a
+single Incident Commander with defined sector/functional roles reporting to them — underpins
+coordinated multi-agency response at aerodromes, as set out in the Aerodrome Emergency Plan.
+
+## Key Concepts
+
+### The Incident Commander role
+
+The first arriving RFFS officer typically assumes the role of **Incident Commander (IC)**
+until relieved by a more senior officer. The IC is responsible for:
+
+- Overall **scene safety** and risk assessment
+- Allocating resources (vehicles, crews, agents) to priority tasks
+- Establishing **sectors** (e.g. forward/attack sector, rescue sector, staging area) and
+  appointing sector commanders as resources grow
+- Maintaining communication with air traffic control, fire control room, and other agencies
+- Authorising stand-down when appropriate
+
+:::info ICAO Reference
+The Aerodrome Emergency Plan, developed per ICAO Annex 14, Volume I, Chapter 9, defines
+incident command arrangements and the interface between RFFS, medical services, security,
+ATC, and external agencies.
+:::
+
+## Command transfer
+
+As an incident escalates, command may transfer to a more senior officer (e.g. a Fire Chief
+or designated AEP-defined authority). Command transfer must be:
+
+- **Explicit** — clearly communicated to all relevant parties, not assumed
+- **Structured** — the incoming commander should receive a handover briefing covering
+  current situation, actions taken, resources committed, and outstanding tasks
+
+:::warning Safety Critical
+An unclear or unannounced change of Incident Commander can lead to conflicting instructions,
+duplicated or missed tasks, and loss of situational awareness across the incident. Command
+transfer must always be explicitly acknowledged by both outgoing and incoming commanders and
+communicated to all units.
+:::
+
+## Sectorisation
+
+As an incident grows beyond the capability of a single command span, the IC divides the
+incident into **sectors** (also called divisions/groups in some ICS terminologies), each with
+its own sector commander reporting to the IC. Typical sectors at an aircraft accident may
+include:
+
+- **Fire/attack sector** — firefighting and fire control operations
+- **Rescue sector** — extraction and triage of casualties
+- **Staging sector** — marshalling of incoming resources before deployment
+- **Medical sector** — casualty treatment and ambulance coordination (often led by medical
+  services with RFFS liaison)
+
+## Multi-agency coordination
+
+At an aircraft accident, RFFS typically works alongside:
+
+- **Medical/ambulance services** — casualty treatment and transport
+- **Police/security services** — scene security, crowd control, and (where relevant)
+  investigation support
+- **Air traffic control** — airspace/airfield movement management
+- **External fire and rescue services** (mutual aid) — additional resources for larger
+  incidents
+
+The AEP defines how these agencies interface under the incident command structure.
+
+## Exam Tips
+
+:::tip Exam Tip
+- The **first arriving RFFS officer** typically becomes Incident Commander until relieved.
+- Command transfer must be **explicit and acknowledged** by both parties and communicated to
+  all units — never assumed.
+- **Sectorisation** (fire/attack, rescue, staging, medical) helps manage span of control as
+  an incident grows.
+- The **Aerodrome Emergency Plan** defines how RFFS interfaces with medical, police, ATC, and
+  external mutual aid agencies.
+- Common MCQ trap: assuming the most senior-ranking person automatically takes command
+  without a formal handover — command transfer requires explicit acknowledgement.
+:::
+
+## Quick Reference
+
+<QuickReference
+  title="Incident Command Key Values"
+  rows={[
+    { label: "Initial Incident Commander", value: "First arriving RFFS officer", note: "Until relieved" },
+    { label: "Command transfer requirement", value: "Explicit handover briefing", note: "Acknowledged by both parties" },
+    { label: "Sector examples", value: "Fire/attack, rescue, staging, medical", note: "Manage span of control" },
+    { label: "Coordinating document", value: "Aerodrome Emergency Plan (AEP)", note: "Defines multi-agency roles" },
+    { label: "Stand-down authority", value: "Incident Commander", note: "Confirms scene safe to release" },
+  ]}
+/>
+
+## Practice Questions
+
+<MCQQuiz
+  topic="incident-command"
+  questions={[
+    {
+      id: "1",
+      question_text: "Who typically assumes the role of Incident Commander initially at an aircraft accident?",
+      options: [
+        "A. The aircraft's captain",
+        "B. The first arriving RFFS officer, until relieved by a more senior officer",
+        "C. A representative from the airline's head office",
+        "D. The most senior passenger on board"
+      ],
+      correct_index: 1,
+      explanation: "The first arriving RFFS officer typically takes on the Incident Commander role to establish initial control, until relieved by a more senior officer per the AEP.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "easy"
+    },
+    {
+      id: "2",
+      question_text: "What is required when command of an incident transfers to a more senior officer?",
+      options: [
+        "A. Nothing - the transfer is automatic and need not be communicated",
+        "B. An explicit, acknowledged handover briefing communicated to all units",
+        "C. Only a written report filed after the incident concludes",
+        "D. The outgoing commander must leave the scene immediately without briefing"
+      ],
+      correct_index: 1,
+      explanation: "Command transfer must be explicit and acknowledged by both outgoing and incoming commanders, with a handover briefing and communication to all units to avoid confusion.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    },
+    {
+      id: "3",
+      question_text: "What is the purpose of dividing a large incident into sectors?",
+      options: [
+        "A. To reduce the number of personnel required overall",
+        "B. To manage span of control by giving sector commanders responsibility for defined areas, reporting to the IC",
+        "C. To assign blame for the incident afterwards",
+        "D. Sectorisation is only used for training exercises, not real incidents"
+      ],
+      correct_index: 1,
+      explanation: "Sectorisation (fire/attack, rescue, staging, medical, etc.) allows the Incident Commander to maintain effective span of control as resource numbers grow during a large incident.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "medium"
+    },
+    {
+      id: "4",
+      question_text: "Which document defines how RFFS interfaces with medical, police, ATC, and mutual aid agencies during an incident?",
+      options: [
+        "A. The Aerodrome Emergency Plan (AEP)",
+        "B. The airline's catering manual",
+        "C. The passenger manifest",
+        "D. The aircraft's maintenance schedule"
+      ],
+      correct_index: 0,
+      explanation: "The AEP, developed under ICAO Annex 14 Chapter 9 guidance, defines the roles, responsibilities, and interfaces among all responding agencies.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "easy"
+    },
+    {
+      id: "5",
+      question_text: "What is a key risk of an unclear or unannounced change of Incident Commander?",
+      options: [
+        "A. None - command changes have no operational impact",
+        "B. Conflicting instructions, duplicated or missed tasks, and loss of situational awareness",
+        "C. It automatically ends the incident response",
+        "D. It only affects paperwork, not operations"
+      ],
+      correct_index: 1,
+      explanation: "Without explicit, communicated command transfer, units may receive conflicting instructions or lose track of who is directing the response, undermining incident management.",
+      icao_reference: "Annex 14, Chapter 9 (pre-incident planning)",
+      difficulty: "hard"
+    }
+  ]}
+/>
+
+## Related Topics
+
+- [Emergency Procedures](/docs/operations/emergency-procedures)
+- [Communication](/docs/operations/communication)
+- [Airside Safety](/docs/operations/airside-safety)
+- [Airport Certification](/docs/regulations/airport-certification)
+- [Attack Strategies](/docs/arff/attack-strategies)

@@ -1,0 +1,9 @@
+{
+  "label": "Practice MCQs",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "Topic-based multiple-choice question banks covering ARFF, regulations, and aircraft systems in CAAN Level 5 exam format."
+  },
+  "description": "Test your knowledge with topic-based practice quizzes."
+}
